@@ -1,0 +1,173 @@
+[
+  {
+    "name": "skill-building",
+    "title": "Skill building",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when writing a new agent skill, fixing a skill the agent ignores or follows badly, saving a correction so it sticks, or tidying a skill library. Researches the job, writes a trigger description and checked steps, tests on a real job and keeps the skill lean.",
+    "path": "skills/skill-building",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/skill-building"
+  },
+  {
+    "name": "learn-from-practitioners",
+    "title": "Learn from practitioners",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use before an unfamiliar task, before building a skill, or when handed a course, video or post with a method in it. Finds people with proven results, reads their transcripts, keeps the methods several agree on, checks claims against official docs and turns them into steps.",
+    "path": "skills/learn-from-practitioners",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/learn-from-practitioners"
+  },
+  {
+    "name": "standing-rules",
+    "title": "Standing rules",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when writing, trimming or fixing an agent's standing rules file such as AGENTS.md, CLAUDE.md or the doctrine in a system prompt, or when the agent keeps breaking a rule it was given. Keeps the file short and current, with narrow approval limits.",
+    "path": "skills/standing-rules",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/standing-rules"
+  },
+  {
+    "name": "agent-memory",
+    "title": "Agent memory",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when deciding what an agent should remember, saving something to memory or the user profile, tidying or consolidating memory, or when memory is full and writes fail. Routes each fact to one home, keeps every-turn memory small and treats remembered state as a pointer to re-check.",
+    "path": "skills/agent-memory",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-memory"
+  },
+  {
+    "name": "learning-from-corrections",
+    "title": "Learning from corrections",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when the person you work for corrects you, rewrites your draft, rejects an option, asks \"are you sure?\" or repeats something they told you before. Fixes the item at its source and records the general lesson in the right place the same turn, so the correction is never needed twice.",
+    "path": "skills/learning-from-corrections",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/learning-from-corrections"
+  },
+  {
+    "name": "prompt-writing",
+    "title": "Prompt writing",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when writing or fixing a prompt for a model doing real work, such as a system prompt, a classifier, a one-shot generation, an extraction or a scheduled job's prompt. Puts the outcome first, supplies the real material, states limits and checks, and tests on real cases before use.",
+    "path": "skills/prompt-writing",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/prompt-writing"
+  },
+  {
+    "name": "model-comparison",
+    "title": "Model comparison",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "description": "Use when deciding whether to switch AI models, comparing two models or agent workflows, or testing whether a cheaper or faster setup is as good. Runs the same real tasks, has a senior judge read actual output and sources, proves which model really ran, and puts quality before cost.",
+    "path": "skills/model-comparison",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/model-comparison"
+  },
+  {
+    "name": "asking-the-owner",
+    "title": "Asking the owner",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or typing a code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.",
+    "path": "skills/asking-the-owner",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/asking-the-owner"
+  },
+  {
+    "name": "work-in-the-open",
+    "title": "Work in the open",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when an agent starts real work for someone, reports progress, hands work to a helper or scheduled job, waits on someone, or is asked what it is working on. Keeps every job in a tracked task with an honest status, a current one-line summary and a review step, so nothing runs silently.",
+    "path": "skills/work-in-the-open",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/work-in-the-open"
+  },
+  {
+    "name": "helper-agent-briefs",
+    "title": "Helper agent briefs",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when handing work to a subagent, helper agent or coding agent, or splitting a big job across several. Writes self-contained briefs, sizes the slices, saves progress so a cut-off helper can be resumed, and checks what comes back before calling it done.",
+    "path": "skills/helper-agent-briefs",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/helper-agent-briefs"
+  },
+  {
+    "name": "agent-handoffs",
+    "title": "Agent handoffs",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when handing work from one agent to another or to a person, passing a project on, writing a spec for someone else to build, or picking up work another agent started. Builds a curated handoff packet, keeps private memory out, and has the receiver confirm and re-verify live state.",
+    "path": "skills/agent-handoffs",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-handoffs"
+  },
+  {
+    "name": "turn-work-into-routines",
+    "title": "Turn work into routines",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when a job done once should become a repeatable process, an SOP or a scheduled routine, or someone says \"do this every week\" or \"make this a process\". Generalises from the first case, writes a full brief with every trap, and gives the routine one standing approval and a visible home.",
+    "path": "skills/turn-work-into-routines",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/turn-work-into-routines"
+  },
+  {
+    "name": "reliable-scheduled-jobs",
+    "title": "Reliable scheduled jobs",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+    "description": "Use when setting up, fixing or reviewing a recurring agent job such as a cron routine, a watcher, a scheduled report or a timed follow-up. Makes the job a full procedure, proves it on a real run, keeps it silent when healthy and catches the traps that make jobs fail without anyone noticing.",
+    "path": "skills/reliable-scheduled-jobs",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/reliable-scheduled-jobs"
+  },
+  {
+    "name": "done-means-verified",
+    "title": "Done means verified",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when finishing a task, about to say something is done, reporting status, or accepting work from a sub-agent or tool. Sets the completion standard, with an acceptance list, consumer-path checks, read-backs of every write and an honest report of what was not done.",
+    "path": "skills/done-means-verified",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/done-means-verified"
+  },
+  {
+    "name": "evidence-led-diagnosis",
+    "title": "Evidence-led diagnosis",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when asked why something broke, why a number changed, whether something exists or works, or to find the cause of a fault. Diagnoses from direct evidence and decisive tests instead of proxy signals, memory or plausible stories.",
+    "path": "skills/evidence-led-diagnosis",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-diagnosis"
+  },
+  {
+    "name": "blocker-checks",
+    "title": "Blocker checks",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when an agent is about to say it is blocked, has no access, can't do something or needs a login, new credentials or spend, or when a helper agent reports a blocker. Separates a failed route from a real blocker and reports a real one with the single action that clears it.",
+    "path": "skills/blocker-checks",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/blocker-checks"
+  },
+  {
+    "name": "evidence-led-reports",
+    "title": "Evidence-led reports",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when asked for an audit, investigation, analysis, review, status report or a sheet someone must review and decide on. Reaches a defensible conclusion from first-party data, separates fact from inference, verifies every figure and builds the deliverable for the reader who acts on it.",
+    "path": "skills/evidence-led-reports",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-reports"
+  },
+  {
+    "name": "human-writing",
+    "title": "Human writing",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.",
+    "path": "skills/human-writing",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/human-writing"
+  },
+  {
+    "name": "agent-secrets-safety",
+    "title": "Agent secrets safety",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "description": "Use when an agent needs a password, API key, token or sign-in code, logs in to a site, saves a new credential, says it has no access, or a secret may have leaked. Keeps secrets in one store, out of chat, logs and memory, and checks identity and scope before acting.",
+    "path": "skills/agent-secrets-safety",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-secrets-safety"
+  }
+]

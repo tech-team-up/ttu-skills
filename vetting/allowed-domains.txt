@@ -1,0 +1,55 @@
+# Domains that may be linked from any file without a per-finding review.
+# Add a domain only when it is a public, general reference (docs, standards,
+# open-source projects) that says nothing about who runs this repo.
+# One domain per line. Subdomains are covered.
+
+# This project
+techteamup.com
+github.com
+githubusercontent.com
+
+# Agent Skills ecosystem
+agentskills.io
+skills.sh
+anthropic.com
+claude.com
+claude.ai
+nousresearch.com
+modelcontextprotocol.io
+openai.com
+
+shields.io
+
+# Standards, licences and references
+opensource.org
+choosealicense.com
+contributor-covenant.org
+w3.org
+schema.org
+mozilla.org
+wikipedia.org
+ietf.org
+rfc-editor.org
+owasp.org
+python.org
+pypi.org
+npmjs.com
+nodejs.org
+semver.org
+yaml.org
+commonmark.org
+gnu.org
+
+# Widely used open tools named in skills
+ffmpeg.org
+yt-dlp.org
+gitleaks.io
+trufflesecurity.com
+
+# Research and citations
+arxiv.org
+aclanthology.org
+doi.org
+developers.google.com
+support.google.com
+epoch.ai

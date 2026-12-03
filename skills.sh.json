@@ -1,0 +1,43 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Build and improve your agent",
+      "description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+      "skills": [
+        "skill-building",
+        "learn-from-practitioners",
+        "standing-rules",
+        "agent-memory",
+        "learning-from-corrections",
+        "prompt-writing",
+        "model-comparison"
+      ]
+    },
+    {
+      "title": "Work with your agent",
+      "description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+      "skills": [
+        "asking-the-owner",
+        "work-in-the-open",
+        "helper-agent-briefs",
+        "agent-handoffs",
+        "turn-work-into-routines",
+        "reliable-scheduled-jobs"
+      ]
+    },
+    {
+      "title": "Work you can trust",
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+      "skills": [
+        "done-means-verified",
+        "evidence-led-diagnosis",
+        "blocker-checks",
+        "evidence-led-reports",
+        "human-writing",
+        "agent-secrets-safety"
+      ]
+    }
+  ],
+  "notGrouped": "bottom"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "ttu-skills",
+  "owner": {
+    "name": "TechTeamUp",
+    "url": "https://techteamup.com"
+  },
+  "metadata": {
+    "description": "Agent skills from the TechTeamUp project, written from real day-to-day use.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "build-your-agent",
+      "description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-building",
+        "./skills/learn-from-practitioners",
+        "./skills/standing-rules",
+        "./skills/agent-memory",
+        "./skills/learning-from-corrections",
+        "./skills/prompt-writing",
+        "./skills/model-comparison"
+      ]
+    },
+    {
+      "name": "work-with-your-agent",
+      "description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/asking-the-owner",
+        "./skills/work-in-the-open",
+        "./skills/helper-agent-briefs",
+        "./skills/agent-handoffs",
+        "./skills/turn-work-into-routines",
+        "./skills/reliable-scheduled-jobs"
+      ]
+    },
+    {
+      "name": "trustworthy-work",
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/done-means-verified",
+        "./skills/evidence-led-diagnosis",
+        "./skills/blocker-checks",
+        "./skills/evidence-led-reports",
+        "./skills/human-writing",
+        "./skills/agent-secrets-safety"
+      ]
+    }
+  ]
+}
