@@ -26,6 +26,8 @@ def frontmatter(path):
     end = text.find("\n---", 4)
     block = text[4:end]
     out = {}
+    sm = re.search(r'^\s+summary:\s*"?(.+?)"?\s*$', block, re.M)
+    out["_summary"] = sm.group(1) if sm else ""
     m = re.search(r"^# (.+)$", text[end:], re.M)
     out["_title"] = m.group(1).strip() if m else path.parent.name
     for line in block.splitlines():
@@ -45,6 +47,8 @@ def main():
         if s not in skills:
             problems.append(f"catalog.json lists {s} but skills/{s}/SKILL.md does not exist")
     for s in skills:
+        if not skills[s]["_summary"]:
+            problems.append(f"skills/{s}/SKILL.md needs metadata.summary, one line for people browsing")
         if grouped.count(s) != 1:
             problems.append(f"skills/{s} must appear in exactly one group in catalog.json")
     if problems:
@@ -71,7 +75,7 @@ def main():
         } for g in groups],
     }, indent=2) + "\n"
     outputs["skills.json"] = json.dumps([
-        {"name": s, "title": skills[s]["_title"], "group": g["title"], "group_description": g["description"], "description": skills[s].get("description", ""),
+        {"name": s, "title": skills[s]["_title"], "summary": skills[s]["_summary"], "group": g["title"], "group_description": g["description"], "description": skills[s].get("description", ""),
          "path": f"skills/{s}", "url": f"https://github.com/{REPO}/tree/main/skills/{s}"}
         for g in groups for s in g["skills"]
     ], indent=2) + "\n"
@@ -80,7 +84,7 @@ def main():
     for g in groups:
         lines.append(f"### {g['title']}\n")
         for s in g["skills"]:
-            desc = re.sub(r"\s+", " ", skills[s].get("description", ""))
+            desc = skills[s]["_summary"] or re.sub(r"\s+", " ", skills[s].get("description", ""))
             lines.append(f"- [{s}](skills/{s}/SKILL.md). {desc}")
         lines.append("")
     readme_path = ROOT / "README.md"

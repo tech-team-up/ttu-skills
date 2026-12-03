@@ -3,6 +3,7 @@ name: prompt-writing
 description: Use when writing or fixing a prompt for a model doing real work, such as a system prompt, a classifier, a one-shot generation, an extraction or a scheduled job's prompt. Puts the outcome first, supplies the real material, states limits and checks, and tests on real cases before use.
 license: MIT
 metadata:
+  summary: "Prompts for real work that give the model the evidence, the limits and how its output will be checked."
   author: TechTeamUp
   version: "1.0"
 ---

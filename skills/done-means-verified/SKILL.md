@@ -3,6 +3,7 @@ name: done-means-verified
 description: Use when finishing a task, about to say something is done, reporting status, or accepting work from a sub-agent or tool. Sets the completion standard, with an acceptance list, consumer-path checks, read-backs of every write and an honest report of what was not done.
 license: MIT
 metadata:
+  summary: "The agent only says done when every part of the request has been checked where you'd look at it."
   author: TechTeamUp
   version: "1.0"
 ---

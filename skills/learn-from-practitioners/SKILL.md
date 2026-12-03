@@ -3,6 +3,7 @@ name: learn-from-practitioners
 description: Use before an unfamiliar task, before building a skill, or when handed a course, video or post with a method in it. Finds people with proven results, reads their transcripts, keeps the methods several agree on, checks claims against official docs and turns them into steps.
 license: MIT
 metadata:
+  summary: "Before a new kind of job, the agent finds out how the people best at it work now and turns that into steps."
   author: TechTeamUp
   version: "1.0"
 ---

@@ -3,6 +3,7 @@ name: evidence-led-diagnosis
 description: Use when asked why something broke, why a number changed, whether something exists or works, or to find the cause of a fault. Diagnoses from direct evidence and decisive tests instead of proxy signals, memory or plausible stories.
 license: MIT
 metadata:
+  summary: "Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source."
   author: TechTeamUp
   version: "1.0"
 ---

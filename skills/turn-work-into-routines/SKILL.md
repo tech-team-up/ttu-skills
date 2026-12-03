@@ -3,6 +3,7 @@ name: turn-work-into-routines
 description: Use when a job done once should become a repeatable process, an SOP or a scheduled routine, or someone says "do this every week" or "make this a process". Generalises from the first case, writes a full brief with every trap, and gives the routine one standing approval and a visible home.
 license: MIT
 metadata:
+  summary: "Turn a job done once into a routine that runs on its own, with every trap from the first run written in."
   author: TechTeamUp
   version: "1.0"
 ---

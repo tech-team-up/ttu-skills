@@ -3,6 +3,7 @@ name: reliable-scheduled-jobs
 description: Use when setting up, fixing or reviewing a recurring agent job such as a cron routine, a watcher, a scheduled report or a timed follow-up. Makes the job a full procedure, proves it on a real run, keeps it silent when healthy and catches the traps that make jobs fail without anyone noticing.
 license: MIT
 metadata:
+  summary: "Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault."
   author: TechTeamUp
   version: "1.0"
 ---

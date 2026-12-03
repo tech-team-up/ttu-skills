@@ -3,6 +3,7 @@ name: human-writing
 description: Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.
 license: MIT
 metadata:
+  summary: "Writing that reads like a person wrote it, built from real samples of their voice, with a lint script for AI tells."
   author: TechTeamUp
   version: "1.0"
 ---

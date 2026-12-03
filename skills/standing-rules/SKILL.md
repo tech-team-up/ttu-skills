@@ -3,6 +3,7 @@ name: standing-rules
 description: Use when writing, trimming or fixing an agent's standing rules file such as AGENTS.md, CLAUDE.md or the doctrine in a system prompt, or when the agent keeps breaking a rule it was given. Keeps the file short and current, with narrow approval limits.
 license: MIT
 metadata:
+  summary: "A short rules file the agent reads every session, with clear approval limits and nothing stale in it."
   author: TechTeamUp
   version: "1.0"
 ---

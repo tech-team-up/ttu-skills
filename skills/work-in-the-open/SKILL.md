@@ -3,6 +3,7 @@ name: work-in-the-open
 description: Use when an agent starts real work for someone, reports progress, hands work to a helper or scheduled job, waits on someone, or is asked what it is working on. Keeps every job in a tracked task with an honest status, a current one-line summary and a review step, so nothing runs silently.
 license: MIT
 metadata:
+  summary: "Every job in a tracked task with an honest status and a one-line summary, so nothing runs out of sight."
   author: TechTeamUp
   version: "1.0"
 ---

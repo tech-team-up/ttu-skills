@@ -3,6 +3,7 @@ name: agent-memory
 description: Use when deciding what an agent should remember, saving something to memory or the user profile, tidying or consolidating memory, or when memory is full and writes fail. Routes each fact to one home, keeps every-turn memory small and treats remembered state as a pointer to re-check.
 license: MIT
 metadata:
+  summary: "What goes in memory, the profile, skills or task notes, so the agent remembers the right things and stays lean."
   author: TechTeamUp
   version: "1.0"
 ---

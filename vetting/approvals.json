@@ -1,6 +1,6 @@
 {
   "repo": {
-    "hash": "sha256:c312852eb993a12dfd92e555ec825f796abc63a1683dd8fd5d6693388e3a5708",
+    "hash": "sha256:68f98e4393e78553b49ae721f8cebdf66f5c5816edf60f85dccb2158278ea534",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -11,70 +11,70 @@
     "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist."
   },
   "skills/agent-handoffs": {
-    "hash": "sha256:3460e5b2db0acf9db18841fe1de7131d45d986202f3b0fa50839fe1c37d3bdc3",
+    "hash": "sha256:f6e1c6ea4d85536993371b74bc2376ff13155fc5fbee7ae969243c6bc555a996",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/agent-memory": {
-    "hash": "sha256:eda522d6e1e1f764abc07ac48bf30f11e5fd8191d24709e2d01de4ad253b954d",
+    "hash": "sha256:652168ef065235a674319c0c7a225504a8c28c99e66a41a70d0ee1bff7b42cad",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/agent-secrets-safety": {
-    "hash": "sha256:0bd5f232d0c8bd9640b482ed5037284c3a04adbbde1fc42520b49efe84ea02a7",
+    "hash": "sha256:d0a6abd6c8f6b4df1bf95bd4812f29a5bd9a57f5d389cf9e1c13cd2ac902f47d",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/asking-the-owner": {
-    "hash": "sha256:2639e3d17828029a12aad2f7942697b6623e23173642f3b2b0551f2b8d32be30",
+    "hash": "sha256:ac79dd7a07ca5062b9459eb28294a2371139d36298f9ddf2343eddb29f2785e9",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/blocker-checks": {
-    "hash": "sha256:0e753ff744091a046897c6b2d88d6457aa17434427770c6587c5d89674dc81b5",
+    "hash": "sha256:ae516d7bb7dc8d831df57260a48f0c26b7c55b5a178fc47f7eeaeae255ee3698",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/done-means-verified": {
-    "hash": "sha256:fc2e222f7d1cf1112ed116b2ba3c4ad5c466791f026baf179f5c1d38717f14cc",
+    "hash": "sha256:4985f5a5afbc5b82d2f789a378645636b58db3413fc3e07c7c0e1a9663e34ebb",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/evidence-led-diagnosis": {
-    "hash": "sha256:b42c2be9ff853698e1ba441be1725c2b7a0c9a588b6772c4f58a6a374d406bf6",
+    "hash": "sha256:3815875ebb04e959f2fb9ed9a0e693548b7c34c056f54271a4de3bc984bf9da8",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/evidence-led-reports": {
-    "hash": "sha256:8f8bab4e343cce30f9fb51871b2bfab3f0fd8b214c8bba3a351ec576fd6e55da",
+    "hash": "sha256:450834bfbd886c3972183cea925134d09ea8c6aae94bdd6acb66234e7e1deb44",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/helper-agent-briefs": {
-    "hash": "sha256:2ca458acbdcd06a279d4030eaf18642b3427b1572d9732f373b8852801186d4e",
+    "hash": "sha256:a8acf5590918df7bef73ed8a16792e2d50d2ac8387bb35389e95ff4345cc87c2",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/human-writing": {
-    "hash": "sha256:66dcf9da48828d4c3d7b0260245e10ec51d40063dbbbb26d4335caa954d890bd",
+    "hash": "sha256:6dbd7ca3bfe7ec88ec1e7049b9990d267e6444e42d1c1040f9c403bb2893d214",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -83,63 +83,63 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source."
   },
   "skills/learn-from-practitioners": {
-    "hash": "sha256:6f447fed37453a6116c68c71b9b18969b28fd66ba4fdf5db02b066cbb48d71ed",
+    "hash": "sha256:37a238beb39e3c77af338f52ff7dd46df06ababc1d04cc31b2f6db5cd6cc8cd7",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/learning-from-corrections": {
-    "hash": "sha256:6922fb0087a5070a59ceb6b1fd0732b336c518744a5b042f4c25c51165e0141a",
+    "hash": "sha256:140bcf7c95af9391960254a291bd85411da8f1acec4bb2c80d74b893b1c7af1d",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/model-comparison": {
-    "hash": "sha256:91f35a358abef73e665578f5d4dbc3abf3b89a8c4d2ca74f3c3c043105876adc",
+    "hash": "sha256:d24d03e94fe6744d649faee85d975901b2bc19349a186eee0d4d1053c17c4f52",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/prompt-writing": {
-    "hash": "sha256:c680b1be9a924a8b641bf695643aa89152927d86d5ef669861d578ae3e501f92",
+    "hash": "sha256:6456cf6015f83216a4db5c33e475a27ce49d3780f044db80145a1ba5074825ab",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/reliable-scheduled-jobs": {
-    "hash": "sha256:2f8b057a953b15d4d3b7c837675f374e05b8fa08ba7c70a58bd1269dae02c8d7",
+    "hash": "sha256:e20302f157af6cb3b35c41f30980acd796cba19802216c697c9a6188a413e6a8",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/skill-building": {
-    "hash": "sha256:9e411933342c722a3aabf233b5b24735a8de49db1f65d04fdd9d6eac06491b54",
+    "hash": "sha256:0db81196659edcdca053882d005aa60704872ae172e8b38be6db2bcb678485df",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/standing-rules": {
-    "hash": "sha256:4b7afdc8ae967aeb1bb851041edb70f92dcc41f5a44b3939beda04cbd8d3e70c",
+    "hash": "sha256:7f5a12aa6ee971a5b994701d0923f4884f26c58c7e22d44ea8c7580a4cc139d7",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/turn-work-into-routines": {
-    "hash": "sha256:a44f0eef13037750dc417587a6304b43a21687576117c864b8b5f237b215180c",
+    "hash": "sha256:d3a7d6c6eb7d31002d12ecf49f8e3299304fa56b0c832d6576ffb4451d676422",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/work-in-the-open": {
-    "hash": "sha256:5cd329864a1e7931a71c2ce9ea75a17b63f5a9d7939754f0395c2d37c17db6c6",
+    "hash": "sha256:3e6d16b0cf4805d71036865f41f3b78149a42dc7bc8305b7cfd04e6b6475a179",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],

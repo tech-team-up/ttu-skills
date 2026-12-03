@@ -3,6 +3,7 @@ name: blocker-checks
 description: Use when an agent is about to say it is blocked, has no access, can't do something or needs a login, new credentials or spend, or when a helper agent reports a blocker. Separates a failed route from a real blocker and reports a real one with the single action that clears it.
 license: MIT
 metadata:
+  summary: "Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence."
   author: TechTeamUp
   version: "1.0"
 ---

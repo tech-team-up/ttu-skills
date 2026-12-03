@@ -27,6 +27,7 @@ name: <name>
 description: Use when ... Then what it does.
 license: MIT
 metadata:
+  summary: One line for people browsing the list, what they get from it.
   author: <you>
   version: "1.0"
 ---

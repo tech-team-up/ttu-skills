@@ -3,9 +3,9 @@
 [![skills.sh](https://skills.sh/b/tech-team-up/ttu-skills)](https://skills.sh/tech-team-up/ttu-skills)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-green.svg)](LICENSE)
 
-Skills that make an AI agent better at working for you. They cover how it builds and keeps its own skills, remembers the right things, learns from your corrections, asks you for decisions, briefs helper agents, finishes work properly and writes like a person.
+Skills that make an AI agent better at working for you. With them it builds and keeps its own skills, remembers the right things, learns from your corrections, asks you for decisions in one tap, briefs helper agents, finishes work properly and writes like a person.
 
-They don't do one business's jobs for you. The skills for your own work should be built around your business, and the first skill here shows your agent how to write them.
+Skills for your own business's jobs work best when they're built around that business, so they aren't here. The skill-building skill shows your agent how to write them.
 
 Each skill follows the [Agent Skills](https://agentskills.io) format, so it works with Claude Code, Hermes Agent, Codex, Cursor and any other agent that reads `SKILL.md` files.
 
@@ -20,15 +20,14 @@ npx skills add tech-team-up/ttu-skills
 npx skills add tech-team-up/ttu-skills --skill human-writing
 ```
 
-In Claude Code, install a group in one step.
+In Claude Code, add the marketplace, then install a group.
 
 ```
-/plugin install build-your-agent --marketplace tech-team-up/ttu-skills
-/plugin install work-with-your-agent --marketplace tech-team-up/ttu-skills
-/plugin install trustworthy-work --marketplace tech-team-up/ttu-skills
+/plugin marketplace add tech-team-up/ttu-skills
+/plugin install build-your-agent@ttu-skills
 ```
 
-On an older Claude Code, run `/plugin marketplace add tech-team-up/ttu-skills` first, then `/plugin install build-your-agent@ttu-skills`.
+The groups are `build-your-agent`, `work-with-your-agent` and `trustworthy-work`.
 
 In [Hermes Agent](https://hermes-agent.nousresearch.com), add the repo as a tap, then install by name.
 
@@ -45,31 +44,31 @@ Or copy a folder from `skills/` into your agent's skills folder by hand.
 
 ### Build and improve your agent
 
-- [skill-building](skills/skill-building/SKILL.md). Use when writing a new agent skill, fixing a skill the agent ignores or follows badly, saving a correction so it sticks, or tidying a skill library. Researches the job, writes a trigger description and checked steps, tests on a real job and keeps the skill lean.
-- [learn-from-practitioners](skills/learn-from-practitioners/SKILL.md). Use before an unfamiliar task, before building a skill, or when handed a course, video or post with a method in it. Finds people with proven results, reads their transcripts, keeps the methods several agree on, checks claims against official docs and turns them into steps.
-- [standing-rules](skills/standing-rules/SKILL.md). Use when writing, trimming or fixing an agent's standing rules file such as AGENTS.md, CLAUDE.md or the doctrine in a system prompt, or when the agent keeps breaking a rule it was given. Keeps the file short and current, with narrow approval limits.
-- [agent-memory](skills/agent-memory/SKILL.md). Use when deciding what an agent should remember, saving something to memory or the user profile, tidying or consolidating memory, or when memory is full and writes fail. Routes each fact to one home, keeps every-turn memory small and treats remembered state as a pointer to re-check.
-- [learning-from-corrections](skills/learning-from-corrections/SKILL.md). Use when the person you work for corrects you, rewrites your draft, rejects an option, asks "are you sure?" or repeats something they told you before. Fixes the item at its source and records the general lesson in the right place the same turn, so the correction is never needed twice.
-- [prompt-writing](skills/prompt-writing/SKILL.md). Use when writing or fixing a prompt for a model doing real work, such as a system prompt, a classifier, a one-shot generation, an extraction or a scheduled job's prompt. Puts the outcome first, supplies the real material, states limits and checks, and tests on real cases before use.
-- [model-comparison](skills/model-comparison/SKILL.md). Use when deciding whether to switch AI models, comparing two models or agent workflows, or testing whether a cheaper or faster setup is as good. Runs the same real tasks, has a senior judge read actual output and sources, proves which model really ran, and puts quality before cost.
+- [skill-building](skills/skill-building/SKILL.md). Write skills your agent opens at the right moment and then follows, and keep the library tidy as it grows.
+- [learn-from-practitioners](skills/learn-from-practitioners/SKILL.md). Before a new kind of job, the agent finds out how the people best at it work now and turns that into steps.
+- [standing-rules](skills/standing-rules/SKILL.md). A short rules file the agent reads every session, with clear approval limits and nothing stale in it.
+- [agent-memory](skills/agent-memory/SKILL.md). What goes in memory, the profile, skills or task notes, so the agent remembers the right things and stays lean.
+- [learning-from-corrections](skills/learning-from-corrections/SKILL.md). Each correction you give gets fixed at its source and saved in the right place, so you never give it twice.
+- [prompt-writing](skills/prompt-writing/SKILL.md). Prompts for real work that give the model the evidence, the limits and how its output will be checked.
+- [model-comparison](skills/model-comparison/SKILL.md). Compare models or workflows on the same real tasks, prove which model actually ran, and judge on quality first.
 
 ### Work with your agent
 
-- [asking-the-owner](skills/asking-the-owner/SKILL.md). Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or typing a code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.
-- [work-in-the-open](skills/work-in-the-open/SKILL.md). Use when an agent starts real work for someone, reports progress, hands work to a helper or scheduled job, waits on someone, or is asked what it is working on. Keeps every job in a tracked task with an honest status, a current one-line summary and a review step, so nothing runs silently.
-- [helper-agent-briefs](skills/helper-agent-briefs/SKILL.md). Use when handing work to a subagent, helper agent or coding agent, or splitting a big job across several. Writes self-contained briefs, sizes the slices, saves progress so a cut-off helper can be resumed, and checks what comes back before calling it done.
-- [agent-handoffs](skills/agent-handoffs/SKILL.md). Use when handing work from one agent to another or to a person, passing a project on, writing a spec for someone else to build, or picking up work another agent started. Builds a curated handoff packet, keeps private memory out, and has the receiver confirm and re-verify live state.
-- [turn-work-into-routines](skills/turn-work-into-routines/SKILL.md). Use when a job done once should become a repeatable process, an SOP or a scheduled routine, or someone says "do this every week" or "make this a process". Generalises from the first case, writes a full brief with every trap, and gives the routine one standing approval and a visible home.
-- [reliable-scheduled-jobs](skills/reliable-scheduled-jobs/SKILL.md). Use when setting up, fixing or reviewing a recurring agent job such as a cron routine, a watcher, a scheduled report or a timed follow-up. Makes the job a full procedure, proves it on a real run, keeps it silent when healthy and catches the traps that make jobs fail without anyone noticing.
+- [asking-the-owner](skills/asking-the-owner/SKILL.md). Questions you can answer in one tap, with everything needed to decide, and none the agent could answer itself.
+- [work-in-the-open](skills/work-in-the-open/SKILL.md). Every job in a tracked task with an honest status and a one-line summary, so nothing runs out of sight.
+- [helper-agent-briefs](skills/helper-agent-briefs/SKILL.md). Briefs that bring finished work back from subagents, in slices small enough to resume if one gets cut off.
+- [agent-handoffs](skills/agent-handoffs/SKILL.md). Pass work to another agent or a person with a short, checked handoff instead of a dump of old chat.
+- [turn-work-into-routines](skills/turn-work-into-routines/SKILL.md). Turn a job done once into a routine that runs on its own, with every trap from the first run written in.
+- [reliable-scheduled-jobs](skills/reliable-scheduled-jobs/SKILL.md). Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault.
 
 ### Work you can trust
 
-- [done-means-verified](skills/done-means-verified/SKILL.md). Use when finishing a task, about to say something is done, reporting status, or accepting work from a sub-agent or tool. Sets the completion standard, with an acceptance list, consumer-path checks, read-backs of every write and an honest report of what was not done.
-- [evidence-led-diagnosis](skills/evidence-led-diagnosis/SKILL.md). Use when asked why something broke, why a number changed, whether something exists or works, or to find the cause of a fault. Diagnoses from direct evidence and decisive tests instead of proxy signals, memory or plausible stories.
-- [blocker-checks](skills/blocker-checks/SKILL.md). Use when an agent is about to say it is blocked, has no access, can't do something or needs a login, new credentials or spend, or when a helper agent reports a blocker. Separates a failed route from a real blocker and reports a real one with the single action that clears it.
-- [evidence-led-reports](skills/evidence-led-reports/SKILL.md). Use when asked for an audit, investigation, analysis, review, status report or a sheet someone must review and decide on. Reaches a defensible conclusion from first-party data, separates fact from inference, verifies every figure and builds the deliverable for the reader who acts on it.
-- [human-writing](skills/human-writing/SKILL.md). Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.
-- [agent-secrets-safety](skills/agent-secrets-safety/SKILL.md). Use when an agent needs a password, API key, token or sign-in code, logs in to a site, saves a new credential, says it has no access, or a secret may have leaked. Keeps secrets in one store, out of chat, logs and memory, and checks identity and scope before acting.
+- [done-means-verified](skills/done-means-verified/SKILL.md). The agent only says done when every part of the request has been checked where you'd look at it.
+- [evidence-led-diagnosis](skills/evidence-led-diagnosis/SKILL.md). Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source.
+- [blocker-checks](skills/blocker-checks/SKILL.md). Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence.
+- [evidence-led-reports](skills/evidence-led-reports/SKILL.md). Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.
+- [human-writing](skills/human-writing/SKILL.md). Writing that reads like a person wrote it, built from real samples of their voice, with a lint script for AI tells.
+- [agent-secrets-safety](skills/agent-secrets-safety/SKILL.md). Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.
 <!-- SKILLS:END -->
 
 ## How the skills are written

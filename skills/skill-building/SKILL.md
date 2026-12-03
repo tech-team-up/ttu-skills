@@ -3,6 +3,7 @@ name: skill-building
 description: Use when writing a new agent skill, fixing a skill the agent ignores or follows badly, saving a correction so it sticks, or tidying a skill library. Researches the job, writes a trigger description and checked steps, tests on a real job and keeps the skill lean.
 license: MIT
 metadata:
+  summary: "Write skills your agent opens at the right moment and then follows, and keep the library tidy as it grows."
   author: TechTeamUp
   version: "1.0"
 ---

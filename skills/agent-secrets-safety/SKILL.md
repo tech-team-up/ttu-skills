@@ -3,6 +3,7 @@ name: agent-secrets-safety
 description: Use when an agent needs a password, API key, token or sign-in code, logs in to a site, saves a new credential, says it has no access, or a secret may have leaked. Keeps secrets in one store, out of chat, logs and memory, and checks identity and scope before acting.
 license: MIT
 metadata:
+  summary: "Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job."
   author: TechTeamUp
   version: "1.0"
 ---

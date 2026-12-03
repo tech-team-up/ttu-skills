@@ -3,6 +3,7 @@ name: model-comparison
 description: Use when deciding whether to switch AI models, comparing two models or agent workflows, or testing whether a cheaper or faster setup is as good. Runs the same real tasks, has a senior judge read actual output and sources, proves which model really ran, and puts quality before cost.
 license: MIT
 metadata:
+  summary: "Compare models or workflows on the same real tasks, prove which model actually ran, and judge on quality first."
   author: TechTeamUp
   version: "1.0"
 ---

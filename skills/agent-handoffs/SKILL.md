@@ -3,6 +3,7 @@ name: agent-handoffs
 description: Use when handing work from one agent to another or to a person, passing a project on, writing a spec for someone else to build, or picking up work another agent started. Builds a curated handoff packet, keeps private memory out, and has the receiver confirm and re-verify live state.
 license: MIT
 metadata:
+  summary: "Pass work to another agent or a person with a short, checked handoff instead of a dump of old chat."
   author: TechTeamUp
   version: "1.0"
 ---

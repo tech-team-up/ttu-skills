@@ -3,6 +3,7 @@ name: helper-agent-briefs
 description: Use when handing work to a subagent, helper agent or coding agent, or splitting a big job across several. Writes self-contained briefs, sizes the slices, saves progress so a cut-off helper can be resumed, and checks what comes back before calling it done.
 license: MIT
 metadata:
+  summary: "Briefs that bring finished work back from subagents, in slices small enough to resume if one gets cut off."
   author: TechTeamUp
   version: "1.0"
 ---

@@ -3,6 +3,7 @@ name: evidence-led-reports
 description: Use when asked for an audit, investigation, analysis, review, status report or a sheet someone must review and decide on. Reaches a defensible conclusion from first-party data, separates fact from inference, verifies every figure and builds the deliverable for the reader who acts on it.
 license: MIT
 metadata:
+  summary: "Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named."
   author: TechTeamUp
   version: "1.0"
 ---

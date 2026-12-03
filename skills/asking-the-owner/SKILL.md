@@ -3,6 +3,7 @@ name: asking-the-owner
 description: Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or typing a code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.
 license: MIT
 metadata:
+  summary: "Questions you can answer in one tap, with everything needed to decide, and none the agent could answer itself."
   author: TechTeamUp
   version: "1.0"
 ---

@@ -3,6 +3,7 @@ name: learning-from-corrections
 description: Use when the person you work for corrects you, rewrites your draft, rejects an option, asks "are you sure?" or repeats something they told you before. Fixes the item at its source and records the general lesson in the right place the same turn, so the correction is never needed twice.
 license: MIT
 metadata:
+  summary: "Each correction you give gets fixed at its source and saved in the right place, so you never give it twice."
   author: TechTeamUp
   version: "1.0"
 ---
