@@ -35,12 +35,13 @@ python3 scripts/vet.py --gate     # scan, then check every unit against its reco
 python3 scripts/vet.py --unit skills/<name>   # one skill only
 ```
 
-It checks four things.
+It checks five things.
 
 1. Structure. Each skill is `skills/<name>/SKILL.md` with frontmatter that follows the [Agent Skills specification](https://agentskills.io/specification), a lowercase-hyphen name that matches its folder, a description under 1,024 characters, `license: MIT`, a SKILL.md under 500 lines, working links to its own `references/`, `scripts/` and `assets/` files, allowed file types only, no symlinks and no file over 200 KB.
 2. Secrets. Private keys, common API key and token shapes, JWTs, credentialed URLs and hard-coded secret assignments.
 3. Privacy patterns. Email addresses, IP addresses, private hostnames, home-folder paths, phone numbers, document IDs, UUIDs and long hex IDs, ticket references, money amounts, dated references and links to domains that aren't on `vetting/allowed-domains.txt`.
-4. A private term list. Maintainers keep a list of names, domains, hosts and other terms that must never appear here, outside this repo, and point the scanner at it with `TTU_SKILLS_DENYLIST`. The list is never committed, since the list itself would say what it protects. `--gate` refuses to run without it, so the gate can't be passed by accident on a machine that lacks it.
+4. Install scanners. Agents scan a skill when someone installs it, and some refuse it outright. Hermes Agent's scanner, for one, blocks a skill that shows `echo` or a download piped into an interpreter anywhere in its files, a usage comment included, and `--force` doesn't override that. A skill people can't install is no use to them, so `vet.py` blocks these shapes itself and, given a Hermes Agent source checkout in `TTU_HERMES_AGENT_DIR`, runs every skill through Hermes' own install scanner. Anything that scanner would block or make the user force is a BLOCK. To show a script reading stdin, use a redirect such as `python3 tool.py - < draft.txt`.
+5. A private term list. Maintainers keep a list of names, domains, hosts and other terms that must never appear here, outside this repo, and point the scanner at it with `TTU_SKILLS_DENYLIST`. The list is never committed, since the list itself would say what it protects. `--gate` refuses to run without it, or without the Hermes Agent checkout, so the gate can't be passed by accident on a machine that lacks either.
 
 Each finding is either BLOCK or REVIEW.
 
@@ -58,7 +59,7 @@ A maintainer reads every file of the skill in full, as a stranger would, with th
 3. Does it say anything about how access, accounts or security are arranged in a real setup? Remove it.
 4. Is every claim either common knowledge, tested by the maintainers, or cited to a public source with a working link?
 5. Is anything copied from a course, book or another person's skill? Rewrite it in our own words and credit the source.
-6. Do the scripts do only what the skill says, run without credentials, stay inside their folder and make no network calls the reader didn't ask for? Read every line.
+6. Do the scripts do only what the skill says, run without credentials, stay inside their folder and make no network calls the reader didn't ask for? Read every line. Does the skill install through an agent's normal install command without a warning or `--force`?
 7. Is it useful to a stranger? Every rule should be something an agent wouldn't already do well by default. Cut generic advice.
 8. Does it work for someone without our paid tools and data? Wherever a step needs data (search volumes, backlinks, rankings, analytics), the skill gives a free route, with any paid tool shown only as a faster option.
 9. Does the description start with when to use it, in the words a person would use when asking for the job?
@@ -92,13 +93,15 @@ Maintainers install the repo's hook once per clone.
 
 ```
 git config core.hooksPath .githooks
+git config ttu.denylist /path/to/private-term-list
+git config ttu.hermesAgent /path/to/hermes-agent
 ```
 
-`.githooks/pre-push` runs `scripts/vet.py --gate` and stops the push if it fails.
+The last line points at a clone of the [Hermes Agent source](https://github.com/NousResearch/hermes-agent). `.githooks/pre-push` updates that clone first, so each push is scanned by the version users have now, then runs `scripts/vet.py --gate` and stops the push if it fails.
 
 ## Outside contributions
 
-Pull requests are welcome. Run `python3 scripts/vet.py` before opening one and fix any BLOCK findings. You won't have the private term list, so the scan you run is the public part. A maintainer then runs the full gate with the private list, does the human review and records it before merging. A pull request that changes a reviewed skill needs a fresh review, however small the change.
+Pull requests are welcome. Run `python3 scripts/vet.py` before opening one and fix any BLOCK findings. You won't have the private term list, so the scan you run is the public part. If you have a Hermes Agent source checkout, set `TTU_HERMES_AGENT_DIR` to it to run the install-scanner check as well. A maintainer then runs the full gate with the private list, does the human review and records it before merging. A pull request that changes a reviewed skill needs a fresh review, however small the change.
 
 ## If something gets through
 

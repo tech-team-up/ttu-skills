@@ -3,7 +3,7 @@ name: human-writing
 description: Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.
 license: MIT
 metadata:
-  summary: "Writing that reads like a person wrote it, built from real samples of their voice, with a lint script for AI tells."
+  summary: "Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells."
   author: TechTeamUp
   version: "1.0"
 ---
@@ -11,6 +11,10 @@ metadata:
 # Human writing
 
 Model writing is easiest to spot by its shape, and banning words like "delve" barely helps. It explains the reason behind every sentence, lists things in threes, corrects beliefs nobody holds and ends on a tidy line. This skill writes from a short list of real facts, in flat plain statements, in a voice copied from real samples, then checks the draft once and stops. The aim is writing the reader can use without edits. Passing an AI detector is a side effect, never the target.
+
+## How it differs from humaniser skills
+
+Most humaniser and anti-slop skills take a finished draft and rewrite it against a list of banned words and phrases. This one starts earlier. The piece is written from a facts brief, in a voice copied from samples of the real writer, so there is less to strip out afterwards. A lint script then checks the draft for shapes such as contrast formulas, padded threes and self-describing openers, as well as words. The detector notes cover testing against a known human sample. If you already have a humaniser skill, use this in place of its rewrite pass rather than as an extra one, since each extra pass makes text more uniform. It doesn't promise text that gets past detectors.
 
 ## When to use
 

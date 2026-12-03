@@ -11,7 +11,14 @@ Checks, in order:
   4. Private term list (optional, maintainers only). Set TTU_SKILLS_DENYLIST
      to a file of terms that must never appear (names, domains, hosts).
      The list itself is never committed here.
-  5. Review gate (--gate). Every skill, and the repo's other files, must match
+  5. Install scanners. Agents scan a skill before they install it, and
+     Hermes Agent refuses some shapes even when forced (a pipe from echo,
+     curl or wget into an interpreter, in a comment as much as in code). A
+     quick built-in check catches those shapes for everyone. With
+     TTU_HERMES_AGENT_DIR pointing at a Hermes Agent source checkout, every
+     skill also goes through Hermes' own install scanner, and anything it
+     would block or ask to force is a BLOCK here. --gate requires it.
+  6. Review gate (--gate). Every skill, and the repo's other files, must match
      a recorded human review in vetting/approvals.json. Any edit after the
      review changes the hash and fails the gate until it is reviewed again.
 
@@ -24,6 +31,11 @@ Usage:
   python3 scripts/vet.py --hash <unit>   print the current hash of a unit
   python3 scripts/vet.py --strict        fail if the private term list is not loaded
 
+Environment:
+  TTU_SKILLS_DENYLIST    path to the private term list (maintainers)
+  TTU_HERMES_AGENT_DIR   path to a Hermes Agent source checkout, for the
+                         install-scanner check (required by --gate)
+
 Standard library only. Exit code 0 means clean, 1 means something to fix.
 """
 import argparse
@@ -32,6 +44,7 @@ import ipaddress
 import json
 import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -83,6 +96,14 @@ EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 IPV4_RE = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")
 URL_RE = re.compile(r"https?://([A-Za-z0-9.-]+)")
 BARE_DOMAIN_RE = re.compile(r"\b((?:[a-z0-9-]+\.)+(?:com|co\.uk|uk|ca|net|org|io|app|dev|ai|xyz|info|biz|us|eu|de|fr|au|nz|london|shop|store|online|site|tech|cloud))\b", re.I)
+
+# Shapes that agent install scanners refuse outright, wherever they appear
+# (comments and usage text included). Show stdin with a redirect instead:
+# `python3 tool.py - < draft.txt`.
+INSTALL_SCANNER_PATTERNS = [
+    ("pipe into an interpreter", r"\becho\s+[^\n]*\|\s*(?:sudo\s+)?(?:sh|bash|zsh|dash|ksh|python|perl|ruby|node)"),
+    ("download piped into an interpreter", r"\b(?:curl|wget)\s+[^|\s][^\n]*\|\s*(?:sudo\s+)?(?:sh|bash|zsh|dash|ksh|python|perl|ruby|node)"),
+]
 
 
 class Finding:
@@ -140,6 +161,43 @@ def load_denylist(strict):
     if strict and not terms:
         sys.exit("vet: the private term list is empty.")
     return terms
+
+
+def hermes_scan(findings, required):
+    """Run every skill through Hermes Agent's own install scanner.
+
+    Returns a short label for the summary line. Anything the scanner rates
+    critical or high (a blocked or must-force install for a community skill)
+    becomes a BLOCK finding."""
+    path = os.environ.get("TTU_HERMES_AGENT_DIR")
+    if not path:
+        if required:
+            sys.exit("vet: TTU_HERMES_AGENT_DIR is not set. --gate needs a Hermes Agent source checkout "
+                     "to run its install scanner. See VETTING.md.")
+        return "Hermes scanner not run"
+    path = Path(path).expanduser().resolve()
+    sys.path.insert(0, str(path))
+    try:
+        from tools.skills_guard import scan_skill, should_allow_install
+    except Exception as exc:  # any import failure means the check did not run
+        sys.exit(f"vet: could not load the Hermes install scanner from {path}: {exc}")
+    try:
+        rev = subprocess.run(["git", "-C", str(path), "log", "-1", "--format=%h %cs"],
+                             capture_output=True, text=True, timeout=10).stdout.strip() or "unknown version"
+    except Exception:
+        rev = "unknown version"
+    for skill_dir in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
+        unit = "skills/" + skill_dir.name
+        result = scan_skill(skill_dir, source="github:tech-team-up/ttu-skills")
+        allowed, _reason = should_allow_install(result)
+        serious = [f for f in result.findings if f.severity in ("critical", "high")]
+        for f in serious:
+            findings.append(Finding("BLOCK", unit, f"{unit}/{f.file}", f.line, "Hermes install scan",
+                                    f"{f.severity} {f.pattern_id}: {f.match[:100]}"))
+        if (result.verdict != "safe" or allowed is not True) and not serious:
+            findings.append(Finding("BLOCK", unit, unit, 0, "Hermes install scan",
+                                    f"verdict {result.verdict}, install not allowed without confirmation"))
+    return f"Hermes scanner {rev}"
 
 
 def unit_of(rel):
@@ -312,6 +370,7 @@ def main():
     denylist = load_denylist(args.strict or args.gate)
     findings = []
     check_structure(findings)
+    hermes_label = hermes_scan(findings, args.gate)
     units = set()
     for p, kind in iter_files():
         rel = p.relative_to(ROOT).as_posix()
@@ -346,6 +405,11 @@ def main():
             findings += [f for f in sub if f.kind.startswith("secret") or f.kind in ("private term", "watch term", "email address", "home folder path", "private hostname", "document ID")]
             continue
         scan_text(rel, unit, text, findings, allowed, denylist)
+        if unit != "repo":
+            for n, line in enumerate(text.splitlines(), 1):
+                for kind, rx in INSTALL_SCANNER_PATTERNS:
+                    if re.search(rx, line, re.I):
+                        findings.append(Finding("BLOCK", unit, rel, n, "install scanner", f"{kind}: {line.strip()[:100]}"))
 
     approvals = json.loads(APPROVALS.read_text()) if APPROVALS.exists() else {}
     failed = False
@@ -376,7 +440,7 @@ def main():
     scope = [f for f in findings if not args.unit or f.unit == args.unit]
     blocks = sum(1 for f in scope if f.level == "BLOCK")
     reviews = sum(1 for f in scope if f.level == "REVIEW")
-    print(f"\nvet: {blocks} block, {reviews} review findings, private list {'loaded' if denylist else 'NOT loaded'}, "
+    print(f"\nvet: {blocks} block, {reviews} review findings, private list {'loaded' if denylist else 'NOT loaded'}, {hermes_label}, "
           f"{'gate on' if args.gate else 'gate off'}: {'FAIL' if failed else 'PASS'}")
     return 1 if failed else 0
 

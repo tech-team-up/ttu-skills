@@ -3,7 +3,7 @@
 
 Usage:
   python3 tell_lint.py FILE [--kind KIND] [house rule flags] [--json]
-  echo "text" | python3 tell_lint.py - --kind email
+  python3 tell_lint.py - --kind email < draft.txt    ("-" reads the draft from stdin)
 
 KIND is one of email, outreach, staff, chat, card, article, product, social.
 It only changes small things (spec-list labels such as "Size: Large" are

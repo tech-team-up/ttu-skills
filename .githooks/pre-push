@@ -2,9 +2,21 @@
 # Stops a push unless every file passes the vetting gate (see VETTING.md).
 # The private term list path comes from TTU_SKILLS_DENYLIST or, if unset,
 # from this clone's own git config:  git config ttu.denylist /path/to/list
+# The Hermes Agent checkout for the install-scanner check comes from
+# TTU_HERMES_AGENT_DIR or:  git config ttu.hermesAgent /path/to/hermes-agent
 if [ -z "$TTU_SKILLS_DENYLIST" ]; then
   TTU_SKILLS_DENYLIST=$(git config --get ttu.denylist)
   export TTU_SKILLS_DENYLIST
+fi
+if [ -z "$TTU_HERMES_AGENT_DIR" ]; then
+  TTU_HERMES_AGENT_DIR=$(git config --get ttu.hermesAgent)
+  export TTU_HERMES_AGENT_DIR
+fi
+# Scan with the scanner users have now, not the one we had last month.
+if [ -n "$TTU_HERMES_AGENT_DIR" ] && [ -d "$TTU_HERMES_AGENT_DIR/.git" ]; then
+  if ! git -C "$TTU_HERMES_AGENT_DIR" pull -q --ff-only 2>/dev/null; then
+    echo "pre-push: could not update the Hermes Agent checkout, scanning with the copy on disk." >&2
+  fi
 fi
 cd "$(git rev-parse --show-toplevel)" || exit 1
 if ! python3 scripts/build_index.py --check || ! python3 scripts/vet.py --gate; then

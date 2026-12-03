@@ -1,14 +1,14 @@
 {
   "repo": {
-    "hash": "sha256:68f98e4393e78553b49ae721f8cebdf66f5c5816edf60f85dccb2158278ea534",
+    "hash": "sha256:cc0f5692d90b40d353b6381c1578febf3d02411329fbd72013ed81e0a230ebcc",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
-      "VETTING.md:money amount:\u00a310",
+      "VETTING.md:money amount:£10",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:f6e1c6ea4d85536993371b74bc2376ff13155fc5fbee7ae969243c6bc555a996",
@@ -74,13 +74,13 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record."
   },
   "skills/human-writing": {
-    "hash": "sha256:6dbd7ca3bfe7ec88ec1e7049b9990d267e6444e42d1c1040f9c403bb2893d214",
+    "hash": "sha256:30bf84981dc3df6f5322d886e6ea5389eacde9ce616d334292429213a6d857d8",
     "reviewed_on": "2026-12-03",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "skills/human-writing/references/evidence.md:link to unlisted domain:graphite.io"
     ],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source. Re-reviewed 2026-12-03 after the tell_lint.py usage line moved from an echo pipe to a stdin redirect (Hermes install scan) and a section on how it differs from humaniser skills was added. Changed files read in full; lint claims checked against tell_lint.py."
   },
   "skills/learn-from-practitioners": {
     "hash": "sha256:37a238beb39e3c77af338f52ff7dd46df06ababc1d04cc31b2f6db5cd6cc8cd7",

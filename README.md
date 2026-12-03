@@ -36,7 +36,7 @@ hermes skills tap add tech-team-up/ttu-skills
 hermes skills install tech-team-up/ttu-skills/skills/human-writing
 ```
 
-Or copy a folder from `skills/` into your agent's skills folder by hand.
+Hermes scans each skill before it installs it. Every skill here is checked against that scan before release and installs without `--force`.
 
 ## Skills
 
@@ -67,7 +67,7 @@ Or copy a folder from `skills/` into your agent's skills folder by hand.
 - [evidence-led-diagnosis](skills/evidence-led-diagnosis/SKILL.md). Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source.
 - [blocker-checks](skills/blocker-checks/SKILL.md). Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence.
 - [evidence-led-reports](skills/evidence-led-reports/SKILL.md). Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.
-- [human-writing](skills/human-writing/SKILL.md). Writing that reads like a person wrote it, built from real samples of their voice, with a lint script for AI tells.
+- [human-writing](skills/human-writing/SKILL.md). Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.
 - [agent-secrets-safety](skills/agent-secrets-safety/SKILL.md). Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.
 <!-- SKILLS:END -->
 

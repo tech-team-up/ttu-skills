@@ -172,7 +172,7 @@
   {
     "name": "human-writing",
     "title": "Human writing",
-    "summary": "Writing that reads like a person wrote it, built from real samples of their voice, with a lint script for AI tells.",
+    "summary": "Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.",
     "group": "Work you can trust",
     "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
     "description": "Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.",
