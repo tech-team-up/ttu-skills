@@ -20,14 +20,15 @@ npx skills add tech-team-up/ttu-skills
 npx skills add tech-team-up/ttu-skills --skill human-writing
 ```
 
-In Claude Code, add the marketplace, then install a group.
+In Claude Code, install a group in one step.
 
 ```
-/plugin marketplace add tech-team-up/ttu-skills
-/plugin install build-your-agent@ttu-skills
+/plugin install build-your-agent --marketplace tech-team-up/ttu-skills
+/plugin install work-with-your-agent --marketplace tech-team-up/ttu-skills
+/plugin install trustworthy-work --marketplace tech-team-up/ttu-skills
 ```
 
-The groups are `build-your-agent`, `work-with-your-agent` and `trustworthy-work`.
+On an older Claude Code, run `/plugin marketplace add tech-team-up/ttu-skills` first, then `/plugin install build-your-agent@ttu-skills`.
 
 In [Hermes Agent](https://hermes-agent.nousresearch.com), add the repo as a tap, then install by name.
 
