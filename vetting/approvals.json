@@ -1,14 +1,14 @@
 {
   "repo": {
-    "hash": "sha256:cc0f5692d90b40d353b6381c1578febf3d02411329fbd72013ed81e0a230ebcc",
-    "reviewed_on": "2026-12-03",
+    "hash": "sha256:cc21eb5cd65aa917b7c2ced8b6221bcb284d22a760b6d74f06f889a30566f9d9",
+    "reviewed_on": "2026-12-04",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
       "VETTING.md:money amount:£10",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:f6e1c6ea4d85536993371b74bc2376ff13155fc5fbee7ae969243c6bc555a996",
