@@ -15,7 +15,7 @@ Answer from evidence, in this order, and act in the same turn.
 - Check whether the scheduler already re-queued it.
 - Gated jobs often record the new gate output before the agent runs. If the agent run died, the change is already consumed and a rerun is suppressed as "no change". Clear the job's stored gate state (or restore the previous output so the run sees a real diff), then trigger, and confirm from side effects that it did the work. A silent reply is not proof.
 - After a restart that cut several jobs, list the day's interrupted runs. Rerun the weekly and monthly ones that would otherwise lose their period. Daily jobs can wait for their next tick.
-- If you only need the job's answer now, run its check script directly. It returns in seconds while the agent run may wait in the queue. If you then act on the job's remit yourself, pause the job first so a queued run doesn't do the same work in parallel.
+- If you only need the job's answer now, run its check script directly. It returns in seconds while the agent run may wait in the queue. If you then act on the job's remit yourself, pause the job first so a queued run doesn't do the same work in parallel, and note the pause on its work item so it is resumed afterwards.
 
 ## Report
 

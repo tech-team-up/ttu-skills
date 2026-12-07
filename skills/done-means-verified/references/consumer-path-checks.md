@@ -29,7 +29,7 @@ Run a cheap check on every dimension, including the ones nobody mentioned. Most 
 
 Read back from the store that owns the data. A cache, a search index or your own earlier write response is a different source.
 
-- Page copy. Clear the caches, load the normal public URL, extract the text of the target section, then assert the new sentence is present and the superseded one is absent there.
+- Page copy. Purge the caches the page passes through with their own purge controls, load the normal public URL, extract the text of the target section, then assert the new sentence is present and the superseded one is absent there.
 - CMS or API update that returns "no change". Treat it as ambiguous and read the stored value.
 - Spreadsheet. Read the exact ranges back unformatted and compare typed values, since formatted reads can show 50 for 50.0 and raise a false mismatch.
 - Bulk or async operations. Count the objects that exist afterwards and diff against intent, per item. An aggregate success count can hide one item that never changed.

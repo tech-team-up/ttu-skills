@@ -39,7 +39,7 @@ Run it monthly, or whenever the library has grown by a handful of skills.
 6. Trim. Apply the size order above to anything past its cap.
 7. Record what changed in the library's change log (outside the skills), so a merge can be traced and undone.
 
-Archive instead of deleting where possible. A merged skill's old text is useful if a lesson was missed in the merge.
+Archive instead of deleting where possible. A merged skill's old text is useful if a lesson was missed in the merge. Before merging or rewriting a skill, keep a copy of its current text (version control or the archive), and show the owner the change log entry, since skills change how future jobs run.
 
 ## Signs a skill needs work
 

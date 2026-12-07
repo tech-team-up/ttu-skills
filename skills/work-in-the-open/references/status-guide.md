@@ -64,7 +64,7 @@ Summary: Booking provider is investigating dropped confirmations. Next check Thu
 Waiting on: booking provider support (ticket opened, reference in notes)
 Next check: <date>
 Give up: <date>, then propose switching to email confirmations
-Attached jobs: daily inbox check for the provider's reply
+Attached jobs: daily check of the provider's support ticket for a reply
 Request (verbatim): > Bookings aren't getting their confirmation emails, can you sort it?
 Notes:
 - <date> Reproduced on the live form. Confirmation never sent. Provider log shows a send error.

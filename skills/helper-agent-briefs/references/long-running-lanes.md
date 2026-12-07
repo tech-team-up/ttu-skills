@@ -6,7 +6,7 @@ For helper work that runs for hours (per-item browser work, form submissions, da
 
 1. Split the items into one list file per lane. Each lane gets the shared brief, its own list, its own scratch folder and the line "other lanes run in parallel, never touch their files".
 2. Each lane appends one progress line per finished item (see brief-template.md).
-3. Run the lanes under a small supervisor. Before each launch it works out the lane's remaining items from the progress file, and it relaunches after a real death until a deadline. A deadline works better than a fixed attempt count, which a burst of restarts can burn through in minutes.
+3. Run the lanes under a small supervisor that launches them through the agent runtime's own interface, as the same ordinary user, never as a system service or with raised privileges. Before each launch it works out the lane's remaining items from the progress file, and it relaunches after a real death until a deadline. A deadline works better than a fixed attempt count, which a burst of restarts can burn through in minutes.
 4. Cap how many heavy lanes run at once across the whole machine, counting other tasks' lanes too. Browser-driving lanes in particular overload a host quickly, and an overloaded host restarts and kills every lane together.
 5. If a lane will need to resume in its own session (keeping its context), record the session ID it runs under so you can find it again.
 
@@ -30,4 +30,4 @@ The pause and resume checklist lives in the work-in-the-open skill. For lanes, t
 
 ## Salvage before rerun
 
-When a lane is killed, collect its partial output from scratch logs and progress files first. Re-dispatch only items with no recorded output. Find leftover processes it started by working folder and either hand them to the new lane in its brief or stop them.
+When a lane is killed, collect its partial output from scratch logs and progress files first. Re-dispatch only items with no recorded output. Find leftover processes it started by the lane's working folder and either hand them to the new lane in its brief or stop them. Stop only processes this task started.

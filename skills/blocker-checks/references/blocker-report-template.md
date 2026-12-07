@@ -22,7 +22,7 @@ Done meanwhile: page written, images resized, preview checked on mobile and desk
 Next once cleared: publish, clear the cache, check the live page.
 ```
 
-Put the action in the message itself, with any link or code the person needs. Never put a secret value in it.
+Put the action in the message itself, with any link or reference the person needs. Never put a secret value or a sign-in code in it, and never ask for one back.
 
 ## A blocker that turned out not to be one
 

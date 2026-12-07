@@ -60,7 +60,7 @@ A fault reported a second time means the last fix was at the wrong layer. Before
 
 Also establish the lifecycle. If nothing in the system ever removes from a store, growth is by design and the limit is a wall. A rising level in an append-only store is normal. Hitting the wall is the fault. An alert set below the wall will fire forever and train people to ignore it.
 
-Config is often read once at start-up. After changing it, read the value from the running process or construct the consuming object in a fresh process. A file read-back shows intent only. State which running processes have picked up the change and which need a restart.
+Config is often read once at start-up. After changing it, read the value from the running process or construct the consuming object in a fresh process. A file read-back shows intent only. State which running processes have picked up the change and which need a restart. Restart through the service's own documented control, and leave a restart of a live or shared service to the owner or to one they have approved.
 
 Leave resource cost out of the decision unless it is material. Arguments that only protect cost (tokens, cache hits, a few extra calls) tend to favour the structurally worse fix.
 
@@ -71,4 +71,4 @@ Leave resource cost out of the decision unless it is material. Arguments that on
 3. Check the fix did not just open the guard. Pair the original failing case (now passes) with one case that should still fail (still fails).
 4. Grep every caller of the changed path. Fixes to one route often leave sibling routes broken.
 5. Add detection only where a recurrence would go unnoticed and the alert would fire only on the real fault. No watchdogs by reflex, since every alarm is something the owner has to live with. Where detection is warranted, use a heartbeat that the job writes on every run, including runs with nothing to do, so "found nothing" and "never ran" look different.
-6. Remove detection once its purpose is over. A watcher left running for weeks is noise.
+6. Remove detection you added once its purpose is over. A watcher left running for weeks is noise.

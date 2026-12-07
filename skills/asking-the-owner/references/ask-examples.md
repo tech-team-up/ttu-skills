@@ -7,8 +7,8 @@ Invented examples for a small dental practice. Adapt the layout to your channel.
 ```text
 Send this reply to Priya about her family's appointments?
 
-From: Alex <reception@example.com>
-To: Priya Shah <priya@example.com>
+From: Alex, Reception
+To: Priya Shah
 Subject: Re: Check-ups for the three of us
 
 Hi Priya,
@@ -75,11 +75,12 @@ Sent on the fast channel with a short timer, never in a task note or a long chat
 
 ```text
 Code needed (5 min). The scheduling tool you asked me to connect has texted a 6-digit sign-in code to your phone for the sign-in I just started.
+Type it into the sign-in page here: <link to the live view>. Please don't send it to me.
 
-[ type the code ]   [Can't now]
+[Carry on with the connection]   [Can't now]
 ```
 
-Arm the follow-up before sending so it uses the code once, within seconds of the reply, and keeps nothing afterwards. Then end the turn. Never use this pattern for a code that authorises a payment, a new payee or a change to bank or security settings. The owner enters those directly.
+The owner types the code into the page itself, so it never reaches the chat or the agent. Arm the follow-up before sending so it checks the page within seconds of the tap on the first option and carries on in the same session. Then end the turn. Never use this pattern for a code that authorises a payment, a new payee or a change to bank or security settings. The owner enters those directly.
 
 ## Waiting on someone else
 
@@ -88,6 +89,6 @@ Not an ask. Record it as waiting.
 ```text
 Waiting on: the equipment lessor, for the signed lease addendum.
 Asked: by email, Monday. Their usual turnaround is 2-3 working days.
-Next check: Thursday morning (re-read the inbox and the e-sign portal).
+Next check: Thursday morning (search the mailbox for the lessor's reply on this thread, and check the e-sign portal).
 Give up and raise it with the owner: the following Tuesday.
 ```

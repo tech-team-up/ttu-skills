@@ -42,7 +42,7 @@ each with how it will be proved.>
 - <file, record, link or dashboard>: <what it is, may the receiver change it>
 
 ## Access needed (by capability, never the secret)
-- <e.g. "can edit the shop's product records", "read access to the support inbox">
+- <e.g. "can edit the shop's product records", "read access to the shared order records">
 - How to get it: <the shared store entry name or the person who grants it>
 
 ## Limits

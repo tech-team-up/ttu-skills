@@ -58,8 +58,8 @@ Never identify a key by its prefix or by what you expected it to be. Call the pr
 
 ## Saving a newly issued credential
 
-1. Generate the password inside the script, or capture the key the moment the provider shows it.
-2. Create the store item with the login URL, username and value. Two-factor setup keys and backup codes go to the owner, never into the item.
+1. Generate the password inside the script, or have the script capture the key from the page the moment the provider shows it and write it straight into the store. The agent never reads it into its output and refers to it by the item name.
+2. Create the store item with the login URL, username and value. Two-factor setup keys and backup codes stay with the owner, who enrols through the live view, never in the item.
 3. Read the item back and confirm the fields are present (lengths, not values).
 4. Complete the change on the site, then sign out and back in with the saved item to prove it works.
 5. Record in memory or the task only that the item exists and its name.

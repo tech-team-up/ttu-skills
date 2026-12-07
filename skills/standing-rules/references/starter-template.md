@@ -50,10 +50,11 @@ same change that alters anything it describes. Delete retired systems outright.
 
 ## Checks after any edit
 
-1. Count the lines. Over about 100 means something belongs in a skill, memory or the task.
-2. Search the file for every tool, host and folder it names, and confirm each still exists and is still used.
-3. Search for pairs of rules on the same subject and make sure they agree.
-4. Start a fresh session and ask the agent two things. What does it do before sending an email to a customer? Where do scratch files go? Both answers should come straight from the current file.
+1. Compare with the previous version and show the owner the changed lines.
+2. Count the lines. Over about 100 means something belongs in a skill, memory or the task.
+3. Search the file for every tool, host and folder it names, and confirm each still exists and is still used.
+4. Search for pairs of rules on the same subject and make sure they agree.
+5. Start a fresh session and ask the agent two things. What does it do before sending an email to a customer? Where do scratch files go? Both answers should come straight from the current file.
 
 ## Writing a new rule
 

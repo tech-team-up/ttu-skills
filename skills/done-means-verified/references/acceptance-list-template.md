@@ -59,4 +59,4 @@ Rules for the report.
 - The first line states the real overall state.
 - "Not done" is its own section, even when it is empty ("Not done. Nothing.").
 - Times, dates and counts come from tool output in this turn.
-- Status of anything live (a deploy, a ticket, a queue) is re-read at the moment of writing.
+- Status of anything live (a deploy, the ticket, a job queue) is re-read at the moment of writing.

@@ -60,7 +60,8 @@ Check: every boundary names an action the agent could take, and you can say what
 3. Fix a contradiction at the line where it started. Adding a newer rule on top ("ignore the rule above about...") leaves two rules competing, and the model may follow either.
 4. A correction the owner gives twice is a missing rule. Decide its layer and write it the same day.
 5. Keep it under about 100 lines. When it grows, move procedures into skills, owner facts into the profile and episodic facts into memory or the task, then merge rules that say the same thing.
-6. Prove it loads. Start a fresh session and ask the agent what its rules say about one boundary and one infrastructure fact. Many agents read the file only at session start, so an edit isn't live in the session that made it.
+6. Keep the previous version and show the change. Edit under version control or save a copy before editing, and show the owner the old and new wording of any rule or boundary you change. The file steers every session, so the owner should see each change to it and be able to put a bad one back.
+7. Prove it loads. Start a fresh session and ask the agent what its rules say about one boundary and one infrastructure fact. Many agents read the file only at session start, so an edit isn't live in the session that made it.
 
 Check: a fresh session answers both questions from the current file.
 

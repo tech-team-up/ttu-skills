@@ -75,7 +75,7 @@
     "summary": "Questions you can answer in one tap, with everything needed to decide, and none the agent could answer itself.",
     "group": "Work with your agent",
     "group_description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
-    "description": "Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or typing a code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.",
+    "description": "Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or entering a sign-in code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.",
     "path": "skills/asking-the-owner",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/asking-the-owner"
   },
