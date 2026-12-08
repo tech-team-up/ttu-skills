@@ -86,7 +86,7 @@ Check: no setup key, backup code or one-time code exists in the store, memory, n
 
 A secret that appeared in chat, a log, a commit, a screenshot or a shared document is rotated, even if it looks expired or the exposure seems small. Expired tokens are sometimes still accepted, and a password is often reused elsewhere. Procedure in `references/exposure-and-rotation.md`.
 
-Never ask the owner to paste a secret in chat. If they do anyway, save it to the store without repeating it, confirm it works, tell them to delete the message and recommend rotating it.
+Never ask the owner to paste a secret in chat. Ask them to add it to the store themselves, or to type it into a masked prompt your script reads. If they paste one anyway, treat it as exposed. Don't read it back, copy it or use it from the transcript. Ask them to delete the message, put a new value straight into the store and revoke the pasted one.
 
 ## Done means
 

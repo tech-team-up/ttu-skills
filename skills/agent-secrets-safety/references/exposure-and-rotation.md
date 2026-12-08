@@ -4,9 +4,9 @@ A secret is exposed once it has appeared anywhere outside the store. That includ
 
 ## Pasted in chat
 
-1. Don't repeat the value in any tool call, file, summary or memory.
-2. If the owner asked you to use it, save it to the store from inside a script, confirm it works with a read-only call, and report only the outcome.
-3. Tell the owner it's saved, that they can delete the message, and that it should be rotated because chat history is stored and synced.
+1. Don't repeat, copy or use the value from the transcript, in any tool call, file, summary or memory.
+2. Tell the owner it's exposed because chat history is stored and synced. Ask them to delete the message, issue a new value and put it straight into the store themselves or through a masked prompt your script reads.
+3. Once the new value works with a read-only call, have the old one revoked. Report only outcomes.
 4. Next time, ask them to add the secret to the store instead.
 
 ## Printed in output or logs

@@ -35,7 +35,7 @@ Read this at step 3, when you have an error and need to know which layer failed.
 - Shape. A refresh fails with an "invalid grant" style error.
 - Proves. This stored grant no longer works.
 - Doesn't prove. That the account was deleted or that access is gone. Another approved grant for the same account may sit in another agent's store or another file.
-- Check. Look for other approved grants for that account before preparing a new consent flow. Read each store as the user that owns it, because an unreadable folder looks like an empty one.
+- Check. Look for other approved grants for that account before preparing a new consent flow. Check them by name, account and expiry only, never opening or printing the token values. A grant that fits is used by the script that needs it. Read each store as the user that owns it, because an unreadable folder looks like an empty one.
 
 ## Locked credential store
 

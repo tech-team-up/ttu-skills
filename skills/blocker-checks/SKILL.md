@@ -44,7 +44,7 @@ A login prompt, a code sent to the owner's phone or a human-verification check i
    Check: each route is tried with its result, or ruled out with a reason, and every negative is a counted one ("checked all 12 projects in workspace A").
 
 6. Check what the owner already holds.
-   Before writing "we'd need to buy" or "needs a licence", search the mailbox for receipts and welcome emails from the vendor, the password manager for the product name, and the accounts the owner already pays for. Read only the messages the search selects. Owners often hold the licence, the seat or the export already.
+   Before writing "we'd need to buy" or "needs a licence", search the mailbox for receipts and welcome emails from the vendor, the password manager for the product name (item names, never values), and the accounts the owner already pays for. List the mail results by sender, subject and date and open only the receipt or welcome email from the vendor's own domain. Owners often hold the licence, the seat or the export already.
    Check: you searched purchases and accounts with a widened query and can say what you found.
 
 7. Re-test the symptom the access was meant to fix.

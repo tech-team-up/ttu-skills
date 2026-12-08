@@ -18,32 +18,32 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/agent-memory": {
-    "hash": "sha256:651d682223b6031fe61397a301a0e7446f25e9c36ace826b1b9f25ec4d2b05fc",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:26dc48df947d3c8c65cd490230842cc86a06e139a2007ba855752db50169ce82",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/agent-secrets-safety": {
-    "hash": "sha256:f5379cbbfe32f16fb525af1d9f74c7aa5a03093b8541be397df4609ae792d73c",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:0f917d8cf179c80ee4f9d1aa630eaf38885acf8e335b75ef07cdd615207fd407",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/asking-the-owner": {
-    "hash": "sha256:c88fa92d68b25431261441579fe1f3cf4d320c4fc2888f7af743405099e7d316",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:a58d54516889c150cdcbf4c4e04884baca8214455e965425673b8e6e49134c9a",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/blocker-checks": {
-    "hash": "sha256:4caa7b792b8dbcd87b29a798fe988b160710253f963b7dfbc32ec46484aa3255",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:7fe1c668c994fa402e907fcbe8e779770ae51bc4d0c67aea70044e93fa75abdc",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/done-means-verified": {
     "hash": "sha256:a65a2fff51ab140b989b853cc6843644415f616996aed81b0c2411c37e296385",
