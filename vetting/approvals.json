@@ -104,11 +104,11 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/prompt-writing": {
-    "hash": "sha256:1479a3d5e45bdb18b4aeb4d5c381b5b12f70b6ead5a20acc0a1f9c4056f54418",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:6ba1d32a1d97ac0c3ae916df50acb11b6fc6485a0806531e22eeda3cc5eb3f38",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying."
   },
   "skills/reliable-scheduled-jobs": {
     "hash": "sha256:ba52f6f59ebded174ab7275b1c6e2772bdbda3f7a3a09608c6e10da1c4694d5d",
@@ -132,11 +132,11 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/turn-work-into-routines": {
-    "hash": "sha256:e3b282f268fd819130764afb5415d04b16a344b83c050b0ec6eae0b7ddbfeb49",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:b7de25dda9deeaaf6cec52637d7b4d6fa0776cdb6ef0f5d3a6bc12e2cb881a97",
+    "reviewed_on": "2026-12-08",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying."
   },
   "skills/work-in-the-open": {
     "hash": "sha256:bdf8945b203de5d8e6741f6a01a9b02dbcc33f718e030ec885ca74c622fd8cb6",

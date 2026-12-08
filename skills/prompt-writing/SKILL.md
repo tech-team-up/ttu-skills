@@ -73,7 +73,7 @@ Check: the prompt has no list of specific senders, products or phrases, unless t
 
 ### 8. Test on real cases, including old data
 
-Build a test set from real past inputs, either a sample the owner exports or items you select by reference, with personal data the test doesn't need removed (see `references/test-sets.md`). Include ordinary ones, edge cases, ones that went wrong before and old records made before the latest change to the data. Run the prompt on all of them and score against what the right answer was. Rerun the whole set after every prompt change, because a fix for one case often breaks another.
+Build a test set from real past inputs, either a sample the owner exports or specific items you choose by ID from a metadata list before opening any of them, with personal data the test doesn't need removed (see `references/test-sets.md`). Include ordinary ones, edge cases, ones that went wrong before and old records made before the latest change to the data. Run the prompt on all of them and score against what the right answer was. Rerun the whole set after every prompt change, because a fix for one case often breaks another.
 
 Check: you have a recorded pass rate on the set before and after the change, and every failure has a named cause.
 
