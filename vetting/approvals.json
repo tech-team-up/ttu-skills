@@ -18,11 +18,21 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/agent-memory": {
-    "hash": "sha256:26dc48df947d3c8c65cd490230842cc86a06e139a2007ba855752db50169ce82",
-    "reviewed_on": "2026-12-08",
+    "hash": "sha256:c45c79aa4f66b3114691dda8be18c1c376714d49a5bcac29a58a53b8460148f6",
+    "reviewed_on": "2026-12-09",
     "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
+    "accepted": [
+      "skills/agent-memory/scripts/memory_maintain.py:money amount:$5",
+      "skills/agent-memory/scripts/memory_maintain.py:money amount:$5.50",
+      "skills/agent-memory/scripts/memory_maintain.py:money amount:$50",
+      "skills/agent-memory/scripts/test_memory_maintain.py:dated reference:13 March 2026",
+      "skills/agent-memory/scripts/test_memory_maintain.py:dated reference:3 March 2026",
+      "skills/agent-memory/scripts/test_memory_maintain.py:money amount:$12.40",
+      "skills/agent-memory/scripts/test_memory_maintain.py:money amount:$12.41",
+      "skills/agent-memory/scripts/test_memory_maintain.py:money amount:$5",
+      "skills/agent-memory/scripts/test_memory_maintain.py:money amount:$5.50"
+    ],
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying. Re-reviewed 2026-12-09 for scripts/memory_maintain.py and its tests: five independent cold reviews (privacy, security, correctness), every finding fixed with a test; accepted findings are fictional fixture amounts and dates. Approved for publishing by the owner."
   },
   "skills/agent-secrets-safety": {
     "hash": "sha256:0f917d8cf179c80ee4f9d1aa630eaf38885acf8e335b75ef07cdd615207fd407",
