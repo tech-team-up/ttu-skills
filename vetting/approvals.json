@@ -39,11 +39,11 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/blocker-checks": {
-    "hash": "sha256:7fe1c668c994fa402e907fcbe8e779770ae51bc4d0c67aea70044e93fa75abdc",
-    "reviewed_on": "2026-12-08",
+    "hash": "sha256:748c8f835d79ba7b753bfa94311de2451f317349521e0dbebfefbda404bc9565",
+    "reviewed_on": "2026-12-09",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying. Re-reviewed 2026-12-09 after the third Snyk audit: other agents grants, adjacent accounts and app admin logins only where the owner already granted them for this work; 401 check reads status and header names, values stripped by script. Changed lines read in full, nothing identifying."
   },
   "skills/done-means-verified": {
     "hash": "sha256:a65a2fff51ab140b989b853cc6843644415f616996aed81b0c2411c37e296385",

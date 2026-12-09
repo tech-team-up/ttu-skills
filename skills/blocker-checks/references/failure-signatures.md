@@ -14,7 +14,7 @@ Read this at step 3, when you have an error and need to know which layer failed.
 - Shape. A request is refused as unauthenticated.
 - Proves. This request lacked something the server wanted.
 - Doesn't prove. That the password or key is wrong. Cookie-authenticated APIs often need an anti-forgery token (a nonce or CSRF header) as well as the cookie. Tokens also expire on a schedule, and some OAuth apps left in a testing mode expire their tokens after a few days.
-- Check. Read the response body and headers for the reason, with any token or cookie values masked. Repeat the call the way a browser does, inside one script that signs in with the stored credential, takes the anti-forgery token from the admin page and sends it with the cookie. Print only whether the token was found and the status that came back, never the token or cookie itself. Refresh the grant and record the provider's own error.
+- Check. Read the status code, the header names and the error message field for the reason. Have the script strip cookie and token values before anything is printed, so the agent never sees them. Repeat the call the way a browser does, inside one script that signs in with the stored credential, takes the anti-forgery token from the admin page and sends it with the cookie. Print only whether the token was found and the status that came back, never the token or cookie itself. Refresh the grant and record the provider's own error.
 
 ## 403 Forbidden
 

@@ -40,7 +40,7 @@ A login prompt, a code sent to the owner's phone or a human-verification check i
    Check: the configured integration was called against the exact target and you have its response.
 
 5. Try every permitted route.
-   Work through the route list in `references/route-inventory.md`. The usual finds are an API where the UI is blocked, an application admin login where the platform login is missing, a credential saved under a different name, an adjacent account that already holds the object, and a grant another agent already uses for the same work. Search credential stores by several names, and confirm you can actually read the store, since a locked one returns an empty search.
+   Work through the route list in `references/route-inventory.md`. The usual finds are an API where the UI is blocked, an application admin login where the platform login is missing, a credential saved under a different name, an adjacent account that already holds the object, and a grant another agent already uses for the same work. Use only those the owner has already granted for this work. Any other route goes in the report as an option for the owner to decide. Search credential stores by several names, and confirm you can actually read the store, since a locked one returns an empty search.
    Check: each route is tried with its result, or ruled out with a reason, and every negative is a counted one ("checked all 12 projects in workspace A").
 
 6. Check what the owner already holds.
