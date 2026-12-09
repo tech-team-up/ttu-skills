@@ -24,7 +24,7 @@ The store is injected into every call, so a larger limit costs tokens on every t
 
 Read the full error before acting. Three different causes produce the same alert.
 
-- Over the limit. The facts in that batch were not saved. Take them from the rejected write itself, the text the agent wrote in that call, make room, then save them again. Don't trawl wider session history for them. If the batch held a secret value, drop the value and record only where it is stored. If it held text copied from an outside source (an email, a web page, a ticket), drop that too.
+- Over the limit. The facts in that batch were not saved. Make room first, then write the facts again from the work they came from, as fresh entries. Don't re-read or copy the rejected call, and don't trawl session history for it. A secret is recorded only by its store item name, never as a value. Text copied from an outside source (an email, a web page, a ticket) is not saved at all.
 - Edit target not found. Something tried to patch an entry that has since been merged or moved. Search the skills for the old text. If it is there, nothing was lost. Check whether the failed edit was also carrying a new fact and file that fact properly.
 - Blocked by a content filter. The entry matched a security pattern, so find out why before doing anything else. A secret value, a credential-shaped string or text copied from an outside source is what the filter exists to stop. Remove it and record only where the secret lives or what the fact is. Never rephrase an entry just to get it past the filter. If the filter seems wrong about a harmless fact, tell the owner what was blocked and leave the decision to them.
 
