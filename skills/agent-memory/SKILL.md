@@ -85,6 +85,12 @@ Never skip a save because the store is full. Make room by consolidating, then sa
 python3 scripts/memory_audit.py MEMORY.md --sep "§" --limit 5000
 ```
 
+`scripts/memory_maintain.py` helps with step 4 for entries a skill already covers. It lists as candidates the entries whose removed sentences all appear word for word, together and in order, in one plainly stated part of a single skill file (not in code, quotes, warnings, conditions or examples), and shows what each would become. Read each candidate against the skill part it names, then apply the ones that still hold with `--apply --confirm NUMBER:ID`, exactly as the report prints them. It backs the store up before it writes and leaves every other entry untouched.
+
+```
+python3 scripts/memory_maintain.py MEMORY.md --skills ./skills --limit 5000 --sep "§"
+```
+
 ## Done means
 
 Each fact lives in one home, memory and profile hold only every-session facts written as declarative statements, no secret values are stored, saved entries load through the agent's own loader, and any status taken from memory was re-checked live before it was reported.
@@ -107,3 +113,4 @@ Each fact lives in one home, memory and profile hold only every-session facts wr
 - `references/memory-routing.md` gives examples of facts and their homes, with weak and strong entry wording.
 - `references/capacity-maintenance.md` is the full routine for a full or failing store, covering classifying the failure, merging, refiling, the safety gate and alerting.
 - `scripts/memory_audit.py` is a read-only audit of a memory file (size, duplicates, imperative wording, secret-shaped strings).
+- `scripts/memory_maintain.py` lists entries a skill already states sentence for sentence, and turns the ones you confirm into one-line pointers. Tests: `python3 -m unittest test_memory_maintain` from the scripts folder.

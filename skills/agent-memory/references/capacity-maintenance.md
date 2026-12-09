@@ -46,6 +46,8 @@ Memory holds facts. Anything with a "first do this, then that" shape belongs in 
 
 Never delete from memory before the skill has been read back.
 
+`scripts/memory_maintain.py` helps with step 3 for entries whose procedure is already in a skill. It applies a strict form of the safety gate below to find candidates: every sentence it would remove must appear word for word, together and in order, in one plainly stated part of the same skill file. A text check can't fully judge context, so it changes only the candidates you confirm by number, after reading each against the skill, and it backs the store up first.
+
 ## The safety gate
 
 The dangerous move is deciding an entry is "already covered" and deleting a fact that isn't recorded anywhere else.
