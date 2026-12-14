@@ -1,6 +1,6 @@
 {
   "repo": {
-    "hash": "sha256:3c2a0722a2343f5253bf77bad86fd1002c83d3331dba60d855b8ed8462e06f3a",
+    "hash": "sha256:bf7b7f4b4567044f18183455d74faade2f71c61ee2ec4d11f4cc72f0e6adfc49",
     "reviewed_on": "2026-12-07",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -8,7 +8,7 @@
       "VETTING.md:money amount:\u00a310",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -154,5 +154,12 @@
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+  },
+  "skills/estimating-agent-work": {
+    "hash": "sha256:ee75a8380f298ed98bee0cc3d3dd37f9d42be5f2465fc66c8873274f75b83f12",
+    "reviewed_on": "2026-12-14",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "Read in full by two independent reviewers (privacy against the private term list, and every figure against the analysis it came from), then by the maintainer. All findings fixed and re-checked before this record, including script edge cases. Figures are aggregate medians and percentiles from our own task data with volumes, dates and work mix generalised. Script is standard library, reads only the CSV files given, no network, no writes."
   }
 }
