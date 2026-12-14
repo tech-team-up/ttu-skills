@@ -16,10 +16,11 @@
     },
     {
       "title": "Work with your agent",
-      "description": "How the agent asks for decisions, tracks its work, hands work over, briefs helpers and runs routines.",
+      "description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
       "skills": [
         "asking-the-owner",
         "work-in-the-open",
+        "estimating-agent-work",
         "helper-agent-briefs",
         "agent-handoffs",
         "turn-work-into-routines",

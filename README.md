@@ -56,6 +56,7 @@ Hermes scans each skill before it installs it. Every skill here is checked again
 
 - [asking-the-owner](skills/asking-the-owner/SKILL.md). Questions you can answer in one tap, with everything needed to decide, and none the agent could answer itself.
 - [work-in-the-open](skills/work-in-the-open/SKILL.md). Every job in a tracked task with an honest status and a one-line summary, so nothing runs out of sight.
+- [estimating-agent-work](skills/estimating-agent-work/SKILL.md). Honest time estimates for AI agent work, from past tasks and the plan, updated as steps finish and checked against actuals.
 - [helper-agent-briefs](skills/helper-agent-briefs/SKILL.md). Briefs that bring finished work back from subagents, in slices small enough to resume if one gets cut off.
 - [agent-handoffs](skills/agent-handoffs/SKILL.md). Pass work to another agent or a person with a short, checked handoff instead of a dump of old chat.
 - [turn-work-into-routines](skills/turn-work-into-routines/SKILL.md). Turn a job done once into a routine that runs on its own, with every trap from the first run written in.
