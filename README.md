@@ -38,6 +38,12 @@ hermes skills install tech-team-up/ttu-skills/skills/human-writing
 
 Hermes scans each skill before it installs it. Every skill here is checked against that scan before release and installs without `--force`.
 
+The skills are also on [ClawHub](https://clawhub.ai/tech-team-up). Every skill there is published under the same name except Done Means Verified, which is listed as `verify-before-done`.
+
+```
+clawhub install @tech-team-up/human-writing
+```
+
 ## Skills
 
 <!-- SKILLS:START -->

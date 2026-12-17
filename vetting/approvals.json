@@ -1,7 +1,7 @@
 {
   "repo": {
-    "hash": "sha256:bf7b7f4b4567044f18183455d74faade2f71c61ee2ec4d11f4cc72f0e6adfc49",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:3af6af56dd790d02450b3a3841b3ea6e3977096840d897a62b6526b3fb36482f",
+    "reviewed_on": "2026-12-17",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
