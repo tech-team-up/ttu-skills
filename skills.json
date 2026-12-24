@@ -4,7 +4,7 @@
     "title": "Skill building",
     "summary": "Write skills your agent opens at the right moment and then follows, and keep the library tidy as it grows.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when writing a new agent skill, fixing a skill the agent ignores or follows badly, saving a correction so it sticks, or tidying a skill library. Researches the job, writes a trigger description and checked steps, tests on a real job and keeps the skill lean.",
     "path": "skills/skill-building",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/skill-building"
@@ -14,7 +14,7 @@
     "title": "Learn from practitioners",
     "summary": "Before a new kind of job, the agent finds out how the people best at it work now and turns that into steps.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use before an unfamiliar task, before building a skill, or when handed a course, video or post with a method in it. Finds people with proven results, reads their transcripts, keeps the methods several agree on, checks claims against official docs and turns them into steps.",
     "path": "skills/learn-from-practitioners",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/learn-from-practitioners"
@@ -24,7 +24,7 @@
     "title": "Standing rules",
     "summary": "A short rules file the agent reads every session, with clear approval limits and nothing stale in it.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when writing, trimming or fixing an agent's standing rules file such as AGENTS.md, CLAUDE.md or the doctrine in a system prompt, or when the agent keeps breaking a rule it was given. Keeps the file short and current, with narrow approval limits.",
     "path": "skills/standing-rules",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/standing-rules"
@@ -34,7 +34,7 @@
     "title": "Agent memory",
     "summary": "What goes in memory, the profile, skills or task notes, so the agent remembers the right things and stays lean.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when deciding what an agent should remember, saving something to memory or the user profile, tidying or consolidating memory, or when memory is full and writes fail. Routes each fact to one home, keeps every-turn memory small and treats remembered state as a pointer to re-check.",
     "path": "skills/agent-memory",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-memory"
@@ -44,17 +44,27 @@
     "title": "Learning from corrections",
     "summary": "Each correction you give gets fixed at its source and saved in the right place, so you never give it twice.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when the person you work for corrects you, rewrites your draft, rejects an option, asks \"are you sure?\" or repeats something they told you before. Fixes the item at its source and records the general lesson in the right place the same turn, so the correction is never needed twice.",
     "path": "skills/learning-from-corrections",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/learning-from-corrections"
+  },
+  {
+    "name": "feedback-loop",
+    "title": "Feedback loop",
+    "summary": "Work out which feedback matters to the business and its goals, fix what caused it, then check the fix worked.",
+    "group": "Build and improve your agent",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
+    "description": "Use when a customer, colleague or supplier complains or suggests a change, when reviews, returns or survey answers need turning into improvements, after a trial run of a process, when starting with a new client or team, or when someone asks \"what should we improve?\". Judges which feedback matters to the business and its goals, fixes the step that caused it, checks real cases afterwards and tells whoever raised it.",
+    "path": "skills/feedback-loop",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/feedback-loop"
   },
   {
     "name": "prompt-writing",
     "title": "Prompt writing",
     "summary": "Prompts for real work that give the model the evidence, the limits and how its output will be checked.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when writing or fixing a prompt for a model doing real work, such as a system prompt, a classifier, a one-shot generation, an extraction or a scheduled job's prompt. Puts the outcome first, supplies the real material, states limits and checks, and tests on real cases before use.",
     "path": "skills/prompt-writing",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/prompt-writing"
@@ -64,7 +74,7 @@
     "title": "Model comparison",
     "summary": "Compare models or workflows on the same real tasks, prove which model actually ran, and judge on quality first.",
     "group": "Build and improve your agent",
-    "group_description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+    "group_description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
     "description": "Use when deciding whether to switch AI models, comparing two models or agent workflows, or testing whether a cheaper or faster setup is as good. Runs the same real tasks, has a senior judge read actual output and sources, proves which model really ran, and puts quality before cost.",
     "path": "skills/model-comparison",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/model-comparison"

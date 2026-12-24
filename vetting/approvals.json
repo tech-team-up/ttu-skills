@@ -1,14 +1,14 @@
 {
   "repo": {
-    "hash": "sha256:3af6af56dd790d02450b3a3841b3ea6e3977096840d897a62b6526b3fb36482f",
-    "reviewed_on": "2026-12-17",
+    "hash": "sha256:027d630bdf50f46a50a22ca304ddba9c74063d2de204d4310a875451a6f6ba70",
+    "reviewed_on": "2026-12-24",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
       "VETTING.md:money amount:\u00a310",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -161,5 +161,12 @@
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers (privacy against the private term list, and every figure against the analysis it came from), then by the maintainer. All findings fixed and re-checked before this record, including script edge cases. Figures are aggregate medians and percentiles from our own task data with volumes, dates and work mix generalised. Script is standard library, reads only the CSV files given, no network, no writes."
+  },
+  "skills/feedback-loop": {
+    "hash": "sha256:d7bdc3dcc4ef4a034d1b9ac3da984036738755b7e7f977813e62efe7bd9b0b9e",
+    "reviewed_on": "2026-12-24",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "An earlier draft was read in full by an independent reviewer for identifying detail, copied text and correctness, and a later draft by a second reviewer who ran it on an invented mixed case. All findings fixed. Final text read in full by the maintainer. Compared by script with the course material behind some of the ideas: no shared wording beyond ordinary phrases. The worked example is invented."
   }
 }

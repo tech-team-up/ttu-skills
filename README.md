@@ -55,6 +55,7 @@ clawhub install @tech-team-up/human-writing
 - [standing-rules](skills/standing-rules/SKILL.md). A short rules file the agent reads every session, with clear approval limits and nothing stale in it.
 - [agent-memory](skills/agent-memory/SKILL.md). What goes in memory, the profile, skills or task notes, so the agent remembers the right things and stays lean.
 - [learning-from-corrections](skills/learning-from-corrections/SKILL.md). Each correction you give gets fixed at its source and saved in the right place, so you never give it twice.
+- [feedback-loop](skills/feedback-loop/SKILL.md). Work out which feedback matters to the business and its goals, fix what caused it, then check the fix worked.
 - [prompt-writing](skills/prompt-writing/SKILL.md). Prompts for real work that give the model the evidence, the limits and how its output will be checked.
 - [model-comparison](skills/model-comparison/SKILL.md). Compare models or workflows on the same real tasks, prove which model actually ran, and judge on quality first.
 

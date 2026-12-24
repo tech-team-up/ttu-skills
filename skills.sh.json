@@ -3,13 +3,14 @@
   "groupings": [
     {
       "title": "Build and improve your agent",
-      "description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+      "description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
       "skills": [
         "skill-building",
         "learn-from-practitioners",
         "standing-rules",
         "agent-memory",
         "learning-from-corrections",
+        "feedback-loop",
         "prompt-writing",
         "model-comparison"
       ]

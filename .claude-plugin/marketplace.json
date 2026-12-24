@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "build-your-agent",
-      "description": "Skills, standing rules, memory and learning from corrections, so the agent gets better every week.",
+      "description": "Skills, standing rules, memory, feedback and learning from corrections, so the agent and the work get better every week.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -20,6 +20,7 @@
         "./skills/standing-rules",
         "./skills/agent-memory",
         "./skills/learning-from-corrections",
+        "./skills/feedback-loop",
         "./skills/prompt-writing",
         "./skills/model-comparison"
       ]
