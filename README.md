@@ -68,6 +68,9 @@ clawhub install @tech-team-up/human-writing
 - [agent-handoffs](skills/agent-handoffs/SKILL.md). Pass work to another agent or a person with a short, checked handoff instead of a dump of old chat.
 - [turn-work-into-routines](skills/turn-work-into-routines/SKILL.md). Turn a job done once into a routine that runs on its own, with every trap from the first run written in.
 - [reliable-scheduled-jobs](skills/reliable-scheduled-jobs/SKILL.md). Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault.
+- [resource-management](skills/resource-management/SKILL.md). Keep usage limits, credits, disks and queues under control, use what's already paid for and clear up old backups and files safely.
+- [owners-best-interests](skills/owners-best-interests/SKILL.md). Look after the owner's money and legal position, and take their side openly in grey areas.
+- [thinking-ahead](skills/thinking-ahead/SKILL.md). See what a decision sets off, start slow things in time and suggest what to do next.
 
 ### Work you can trust
 
@@ -77,6 +80,7 @@ clawhub install @tech-team-up/human-writing
 - [evidence-led-reports](skills/evidence-led-reports/SKILL.md). Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.
 - [human-writing](skills/human-writing/SKILL.md). Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.
 - [agent-secrets-safety](skills/agent-secrets-safety/SKILL.md). Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.
+- [backup-plan](skills/backup-plan/SKILL.md). Make changes you can undo, keep backups that really restore, and know what takes over when something fails.
 <!-- SKILLS:END -->
 
 ## How the skills are written

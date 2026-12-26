@@ -9,14 +9,14 @@
     {
       "title": "Work with your agent",
       "slug": "work-with-your-agent",
-      "description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
-      "skills": ["asking-the-owner", "work-in-the-open", "estimating-agent-work", "helper-agent-briefs", "agent-handoffs", "turn-work-into-routines", "reliable-scheduled-jobs"]
+      "description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
+      "skills": ["asking-the-owner", "work-in-the-open", "estimating-agent-work", "helper-agent-briefs", "agent-handoffs", "turn-work-into-routines", "reliable-scheduled-jobs", "resource-management", "owners-best-interests", "thinking-ahead"]
     },
     {
       "title": "Work you can trust",
       "slug": "trustworthy-work",
-      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
-      "skills": ["done-means-verified", "evidence-led-diagnosis", "blocker-checks", "evidence-led-reports", "human-writing", "agent-secrets-safety"]
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
+      "skills": ["done-means-verified", "evidence-led-diagnosis", "blocker-checks", "evidence-led-reports", "human-writing", "agent-secrets-safety", "backup-plan"]
     }
   ]
 }

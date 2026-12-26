@@ -27,7 +27,7 @@
     },
     {
       "name": "work-with-your-agent",
-      "description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+      "description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -37,12 +37,15 @@
         "./skills/helper-agent-briefs",
         "./skills/agent-handoffs",
         "./skills/turn-work-into-routines",
-        "./skills/reliable-scheduled-jobs"
+        "./skills/reliable-scheduled-jobs",
+        "./skills/resource-management",
+        "./skills/owners-best-interests",
+        "./skills/thinking-ahead"
       ]
     },
     {
       "name": "trustworthy-work",
-      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -51,7 +54,8 @@
         "./skills/blocker-checks",
         "./skills/evidence-led-reports",
         "./skills/human-writing",
-        "./skills/agent-secrets-safety"
+        "./skills/agent-secrets-safety",
+        "./skills/backup-plan"
       ]
     }
   ]
