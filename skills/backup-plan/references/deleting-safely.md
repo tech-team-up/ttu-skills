@@ -8,7 +8,7 @@
 4. Copy them somewhere the same login can't delete. In a small group, an export in the owner's own storage will do.
 5. Read the copy back. Every ID on the list is in it, it opens, and a few items picked at random match the original in full.
 6. Check for late writes. If anything changed since the copy, copy again.
-7. Make sure you have the owner's yes. If they asked for this deletion and your list matches what they described, you do. Ask once if the count or the meaning differs, or if no copy will be kept and they haven't already agreed to that, showing the count, some examples and what can't be undone.
+7. Make sure you have the owner's yes. If they asked for this deletion and your list matches what they described, you do. Ask once if the count or the meaning differs, or if no copy will be kept and they haven't already agreed to that, showing the count, some examples and what can't be undone. A vague yes isn't enough. "Tidy up the old records" doesn't approve deleting 400 of them.
 8. Where you can, switch it off or hide it first and wait. Agree how long.
 9. Delete only the listed IDs. Do a few, check, then the rest.
 10. Look again. The items have gone, the totals next to them haven't moved, and whatever used them still works.

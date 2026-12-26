@@ -5,26 +5,26 @@ license: MIT
 metadata:
   summary: "See what a decision sets off, start slow things in time and suggest what to do next."
   author: TechTeamUp
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Thinking ahead
 
-An agent that only does what it's told leaves the owner to do all the noticing. They find out about the deadline, the broken page or the wasted credit by asking.
+An agent that only does what it's told leaves the owner to do all the noticing. They find out about the deadline, the clash in the diary or the wasted credit by asking.
 
 Looking ahead has two halves. Follow each decision to what it sets off, and bring the owner the next useful step before they need to think of it. Both have to be worth their time, because ten weak ideas a week teach people to ignore the good one.
 
 ## When to use
 
-- A change is about to be made to something other people, pages or jobs rely on.
+- A change is about to be made to something other people, plans or systems rely on.
 - A choice will still matter in six months.
-- Something has a date, such as a launch, an event, a renewal or a filing.
+- Something has a date, such as a launch, a trip, an exam, a renewal or a filing.
 - A job is finishing and there may be a next step.
 - The owner asks for ideas, or says they want you to be more proactive.
 
 Match the effort to what's at stake. A small change needs step 1 and step 5. Use the rest when it's costly, lasting or hard to undo.
 
-For the money side of a decision, use owners-best-interests. To plan how to undo a change, use backup-plan.
+For the money side of a decision, use owners-best-interests. To plan for things going wrong, use backup-plan. To share out money, time or people, use resource-management.
 
 ## Method
 
@@ -33,8 +33,8 @@ For the money side of a decision, use owners-best-interests. To plan how to undo
 Ask "and then what?" until the answers stop mattering. These questions find most of it.
 
 1. Who or what uses this? Switching something on makes work for someone. Can they handle all of it?
-2. Where else is this fact written? Search for the old price, name or rule in pages, emails, guides, templates and scheduled jobs. For a new price, settle whether it goes by the date of the order, the work or the invoice.
-3. What could put the old version back? A sync, a template or a rebuild may still hold it.
+2. Where else is this fact written? Search everywhere people read the old version, such as pages, messages, calendars, guides, labels and scheduled jobs. Settle when the new one starts and what happens to anything already under way.
+3. What could put the old version back? A sync, a template, a printed copy or somebody's habit may still hold it.
 4. What else hangs on the same supplier, account or rule?
 5. Which alarm or report will this set off?
 6. What happens at the edges, with a very small one, a very large one and the busiest day?
@@ -109,9 +109,9 @@ If the owner has asked for ideas, or there's no list yet, start with the look ah
 - Is what it rests on true today?
 - Whose problem does it solve? "Others do this" isn't a reason.
 - Is what's there now already working?
-- What is it worth in money, time or risk, on evidence from the owner's own records? If you can't work it out, say so.
+- What is it worth in money, time, health or lower risk, on evidence from the owner's own records? If you can't work it out, say so.
 - Is this the right moment, given what else is going on?
-- Before you drop one, could it be worth more to another part of the business?
+- Before you drop one, could it be worth more to another part of the business or of the owner's life?
 
 Then write it so it can be answered in one go. Give the action, what it's worth, the evidence, the cost or risk, and what you'll do on a yes. `references/suggestions.md` has a layout and examples.
 

@@ -52,11 +52,11 @@ Where a supplier's mistake cost the owner money, ask them politely to put it rig
 
 ## An insurance policy
 
-Do this well before renewal, and whenever the business starts doing something new.
+Do this well before renewal, and whenever something changes, such as a new service, a move, a trip or a new driver.
 
 1. Read the policy schedule and the facts it was set up on. Emails and memory leave things out.
-2. Compare what was declared, such as the trade, turnover and staff, with today. In some countries a wrong figure lets the insurer cut every claim.
-3. List every activity and type of product by name, and ask for written confirmation of each. "The products we sell" gets a vague answer.
+2. Compare what was declared with today. For a business that's the trade, turnover and staff. For a person it may be the address, who lives there, health, how a car is used or what their belongings are worth. In some countries a wrong figure lets the insurer cut every claim.
+3. List every activity, trip, valuable item and type of product by name, and ask for written confirmation of each. "The products we sell" gets a vague answer.
 4. Compare the limits with what the owner's quotes promise and what clients' contracts ask for. Check whether a limit is per claim or for the whole year.
 5. For cover that pays only on claims made while the policy runs, ask what date it goes back to and avoid any gap.
 6. Correct wrong figures plainly, and warn the owner that the price may rise.

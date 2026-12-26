@@ -1,6 +1,6 @@
 {
   "repo": {
-    "hash": "sha256:7c0661ece7a5a0f9fafe6b6a6074dc4b4850dd60e2a46a86b2524adbfcaeda15",
+    "hash": "sha256:5cd6f80a6423b3f64f95294c90c8fb60f6a01b3653320ab4db983cd3bec42006",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -8,7 +8,7 @@
       "VETTING.md:money amount:£10",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -49,91 +49,93 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying."
   },
   "skills/backup-plan": {
-    "hash": "sha256:a550cc732ddf4e79a70a25990f9990578ddb44e4585d77c878107bd0e4afb608",
+    "hash": "sha256:b2dc591303af5a1125ad538a99d25744ad6f7d00da745295fc5056da7cf9776e",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "skills/backup-plan/references/sources.md:link to unlisted domain:about.gitlab.com",
       "skills/backup-plan/references/sources.md:link to unlisted domain:arstechnica.com",
+      "skills/backup-plan/references/sources.md:link to unlisted domain:behavioralscientist.org",
       "skills/backup-plan/references/sources.md:link to unlisted domain:martinfowler.com",
       "skills/backup-plan/references/sources.md:link to unlisted domain:simonwillison.net",
       "skills/backup-plan/references/sources.md:link to unlisted domain:sre.google",
+      "skills/backup-plan/references/sources.md:link to unlisted domain:www.ready.gov",
       "skills/backup-plan/references/sources.md:link to unlisted domain:www.sec.gov",
       "skills/backup-plan/references/sources.md:link to unlisted domain:www.sqlite.org"
     ],
-    "notes": "Two rounds of independent review of the full text (identifying detail, facts against primary sources, usefulness on paper jobs). All blockers and should-fix findings fixed. Public incidents are cited to published reports. Accepted: links to the cited public sources. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying."
+    "notes": "Rewritten to cover its whole subject. Independently reviewed for identifying detail, facts against each cited source, safety and contradictions, and for usefulness on requests from unlike parts of life and work, including 42 written by someone who had not seen the skills. Every blocker, must-fix and should-fix finding was fixed, and the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses."
   },
   "skills/blocker-checks": {
-    "hash": "sha256:748c8f835d79ba7b753bfa94311de2451f317349521e0dbebfefbda404bc9565",
-    "reviewed_on": "2026-12-09",
+    "hash": "sha256:20f9da53d9785baaa3850c23e54e2cbc4a3bc0680e551ec7fed44db243a6a51d",
+    "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying. Re-reviewed 2026-12-09 after the third Snyk audit: other agents grants, adjacent accounts and app admin logins only where the owner already granted them for this work; 401 check reads status and header names, values stripped by script. Changed lines read in full, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08 after the second Snyk audit: filter blocks are investigated not reworded, credential searches list names only, pasted secrets are treated as exposed, mail results are listed before one item is opened. Changed lines read in full, nothing identifying. Re-reviewed 2026-12-09 after the third Snyk audit: other agents grants, adjacent accounts and app admin logins only where the owner already granted them for this work; 401 check reads status and header names, values stripped by script. Changed lines read in full, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/done-means-verified": {
-    "hash": "sha256:16e0362259a39b02cffa5fb7118a4ac051fb4386d9727b575027f6c0cc8aa72f",
+    "hash": "sha256:464a2ac352ed299c36009153ef7da3c62e36f4e50387bf73a1ca13d92c9bbc5d",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (test records are tracked by ID). Changed lines read by the maintainer and two independent reviewers, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (test records are tracked by ID). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/estimating-agent-work": {
-    "hash": "sha256:ee75a8380f298ed98bee0cc3d3dd37f9d42be5f2465fc66c8873274f75b83f12",
-    "reviewed_on": "2026-12-14",
-    "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "Read in full by two independent reviewers (privacy against the private term list, and every figure against the analysis it came from), then by the maintainer. All findings fixed and re-checked before this record, including script edge cases. Figures are aggregate medians and percentiles from our own task data with volumes, dates and work mix generalised. Script is standard library, reads only the CSV files given, no network, no writes."
-  },
-  "skills/evidence-led-diagnosis": {
-    "hash": "sha256:3cfc44cc33174d0faf716745ae478a4d4e0b33d316e4d0ec5b7f1240b9156a49",
-    "reviewed_on": "2026-12-07",
-    "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
-  },
-  "skills/evidence-led-reports": {
-    "hash": "sha256:2b945d521ad2baeb5d2aaf56f8e52760b746479d23df2640736fd1d8ec58c16f",
-    "reviewed_on": "2026-12-07",
-    "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
-  },
-  "skills/feedback-loop": {
-    "hash": "sha256:d7bdc3dcc4ef4a034d1b9ac3da984036738755b7e7f977813e62efe7bd9b0b9e",
-    "reviewed_on": "2026-12-24",
-    "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "An earlier draft was read in full by an independent reviewer for identifying detail, copied text and correctness, and a later draft by a second reviewer who ran it on an invented mixed case. All findings fixed. Final text read in full by the maintainer. Compared by script with the course material behind some of the ideas: no shared wording beyond ordinary phrases. The worked example is invented."
-  },
-  "skills/helper-agent-briefs": {
-    "hash": "sha256:ae0dbc565bf90bffad3786464428ca76f068cde41bad62f2544087454a769434",
+    "hash": "sha256:8334814b185b5a18ac879b381a063c52e3da078ab987516ad7a75dd11cc54869",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a cap in a brief is only a request). Changed lines read by the maintainer and two independent reviewers, nothing identifying."
+    "notes": "Read in full by two independent reviewers (privacy against the private term list, and every figure against the analysis it came from), then by the maintainer. All findings fixed and re-checked before this record, including script edge cases. Figures are aggregate medians and percentiles from our own task data with volumes, dates and work mix generalised. Script is standard library, reads only the CSV files given, no network, no writes. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+  },
+  "skills/evidence-led-diagnosis": {
+    "hash": "sha256:c17da4d38b5eaf2a7d10cbc9471796455a86125ae4233eefb005938ed2c581c5",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+  },
+  "skills/evidence-led-reports": {
+    "hash": "sha256:50f24ca022e41030813f8741033d350549432fd68edab6c3f3859eeae6910e29",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+  },
+  "skills/feedback-loop": {
+    "hash": "sha256:5d1ddc5c3a23f2a144f96220e0a0d313821b397c7a4c3bafbd45d2e6645b4f15",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "An earlier draft was read in full by an independent reviewer for identifying detail, copied text and correctness, and a later draft by a second reviewer who ran it on an invented mixed case. All findings fixed. Final text read in full by the maintainer. Compared by script with the course material behind some of the ideas: no shared wording beyond ordinary phrases. The worked example is invented. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+  },
+  "skills/helper-agent-briefs": {
+    "hash": "sha256:61f169a6146874d6b2a9257fb473fa8d45b9f20acaca9a951269a2e3973e5b8a",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a cap in a brief is only a request). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/human-writing": {
-    "hash": "sha256:0f8b3a4e8458ac5c598de4435a47bfd7e57cdde62de642fa12d2e9aa4126c583",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:4f9c5c4675c428458c1429d0bf1e76bb78202f38820eee93e22fbb3de37d5bae",
+    "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "skills/human-writing/references/evidence.md:link to unlisted domain:graphite.io"
     ],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source. Re-reviewed 2026-12-03 after the tell_lint.py usage line moved from an echo pipe to a stdin redirect (Hermes install scan) and a section on how it differs from humaniser skills was added. Changed files read in full; lint claims checked against tell_lint.py. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source. Re-reviewed 2026-12-03 after the tell_lint.py usage line moved from an echo pipe to a stdin redirect (Hermes install scan) and a section on how it differs from humaniser skills was added. Changed files read in full; lint claims checked against tell_lint.py. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/learn-from-practitioners": {
-    "hash": "sha256:3088769611acb4cb4bc34cc3c0e7dd5cce7591df66fc753a64d3bf588630c8ff",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:5d9b33cda9e955f822745968454c1703f10a9a9416fb2c8edfacc620c3dfdd69",
+    "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/learning-from-corrections": {
-    "hash": "sha256:3ae7d45c188cfc563ebdf815b95e7143254ba9a84f8369c35fa33f48ba63a971",
-    "reviewed_on": "2026-12-07",
+    "hash": "sha256:8e67985e49d9c3f2fa154dd17cca3d6a17f56be977f145ee8eb8f7e143054d7a",
+    "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/model-comparison": {
     "hash": "sha256:cdf415ca3090f1f5b2c48054c0653c83b4208165da181c1befa1decff67339d8",
@@ -143,7 +145,7 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/owners-best-interests": {
-    "hash": "sha256:352ce2347924cc0a65d35ecf6a9a92b8e4a6c3cf9ca9916946888123db939b52",
+    "hash": "sha256:95cc06bf9eab749d5d4110400228a5a50a79bc81119b6c953291f8d8bb151047",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -153,7 +155,7 @@
       "skills/owners-best-interests/references/sources.md:link to unlisted domain:www.legislation.gov.uk",
       "skills/owners-best-interests/references/sources.md:link to unlisted domain:www.pon.harvard.edu"
     ],
-    "notes": "Independent review of the full text for identifying detail, honesty, legal and tax accuracy, and a second for usefulness on paper jobs. The blocker and every should-fix finding were fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction, and that the owner releases payments. Changed lines read, nothing identifying. Re-reviewed after adding general steps for checking an insurance policy. Read in full, nothing identifying."
+    "notes": "Independent review of the full text for identifying detail, honesty, legal and tax accuracy, and a second for usefulness on paper jobs. The blocker and every should-fix finding were fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction, and that the owner releases payments. Changed lines read, nothing identifying. Re-reviewed after adding general steps for checking an insurance policy. Read in full, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/prompt-writing": {
     "hash": "sha256:6ba1d32a1d97ac0c3ae916df50acb11b6fc6485a0806531e22eeda3cc5eb3f38",
@@ -163,40 +165,45 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying."
   },
   "skills/reliable-scheduled-jobs": {
-    "hash": "sha256:94bbd20961bde7af4cc1b4709d5d690d22f27f5b984e5e8ea48c16505d4b00da",
+    "hash": "sha256:93c77bc31b8821290660fb38fe81139f0085509244f83655741a1ff126267b15",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a check that could not look is its own result, and count findings before switching a wide check on). Changed lines read by the maintainer and two independent reviewers, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a check that could not look is its own result, and count findings before switching a wide check on). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/resource-management": {
-    "hash": "sha256:2c7b4d80d19783222656d027b0248b66712ca8bba67fcd2f8a02c829b349559b",
+    "hash": "sha256:4402e13e79c55afe32be5699fd4235ffeda472fb2540a3196f53cdc0d8108b13",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
+      "skills/resource-management/references/kinds-of-resource.md:money amount:£120",
+      "skills/resource-management/references/kinds-of-resource.md:money amount:£700,",
       "skills/resource-management/references/sources.md:dated reference:2017-08-08",
       "skills/resource-management/references/sources.md:link to unlisted domain:aws.amazon.com",
+      "skills/resource-management/references/sources.md:link to unlisted domain:donellameadows.org",
+      "skills/resource-management/references/sources.md:link to unlisted domain:paulrcook.com",
       "skills/resource-management/references/sources.md:link to unlisted domain:sre.google",
-      "skills/resource-management/references/sources.md:link to unlisted domain:www.brendangregg.com"
+      "skills/resource-management/references/sources.md:link to unlisted domain:www.brendangregg.com",
+      "skills/resource-management/references/sources.md:link to unlisted domain:www.tocinstitute.org"
     ],
-    "notes": "Two rounds of independent review of the full text (identifying detail, facts against primary sources, usefulness on paper jobs), with the script attacked on resets, clean-ups, dips, timezones, stale and malformed input. All blockers and should-fix findings fixed. Script reads one file or standard input, writes nothing, makes no network calls. Accepted: links to the cited public sources and the date inside one source's web address. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying."
+    "notes": "Rewritten to cover its whole subject. Independently reviewed for identifying detail, facts against each cited source, safety and contradictions, and for usefulness on requests from unlike parts of life and work, including 42 written by someone who had not seen the skills. Every blocker, must-fix and should-fix finding was fixed, and the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses."
   },
   "skills/skill-building": {
-    "hash": "sha256:574fa1e8e01d3e1f0cb9e3e8a37ace3fbdab2dfdd9495f13bca917e3192e65cc",
-    "reviewed_on": "2026-12-07",
-    "reviewer": "TechTeamUp maintainers",
-    "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
-  },
-  "skills/standing-rules": {
-    "hash": "sha256:7da0010a3cbb64b21eeb07dae34e2ceccbf0288f8e70184042501a39fe7e0c13",
+    "hash": "sha256:d5c8ca9b63217dfc574f96c0ebcfa3aa398890cae2bca85dcb1ff116deeecc79",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a section on the owner's interests and thinking ahead). Changed lines read by the maintainer, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+  },
+  "skills/standing-rules": {
+    "hash": "sha256:2e8008a732ce0c4502b81251cdd1191dbed459b252276af999faed1c6b071824",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [],
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a section on the owner's interests and thinking ahead). Changed lines read by the maintainer, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/thinking-ahead": {
-    "hash": "sha256:d9efee3ac377671e319f9fe71b5d7af4c02c400107d2befd636dc72540b16ee0",
+    "hash": "sha256:1217ba8a742989ed1d0e3b38c22bd232ffad5989b0196d4f5ab511521425ff24",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -206,14 +213,14 @@
       "skills/thinking-ahead/references/sources.md:link to unlisted domain:www.oaktreecapital.com",
       "skills/thinking-ahead/references/sources.md:link to unlisted domain:www.psychologytoday.com"
     ],
-    "notes": "Independent review of the full text for identifying detail, honesty and accuracy, and a second for usefulness on paper jobs. Every must-fix and should-fix finding was fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying."
+    "notes": "Independent review of the full text for identifying detail, honesty and accuracy, and a second for usefulness on paper jobs. Every must-fix and should-fix finding was fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/turn-work-into-routines": {
-    "hash": "sha256:b7de25dda9deeaaf6cec52637d7b4d6fa0776cdb6ef0f5d3a6bc12e2cb881a97",
-    "reviewed_on": "2026-12-08",
+    "hash": "sha256:d7f039a2e78b5721c2836c5c8681fafa64a7b67bf26a33cd7e8d5d32b868a2c5",
+    "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/work-in-the-open": {
     "hash": "sha256:91ae98057819e5022e4f0cde2613b088e360b7732d28082d213db071c838ce8f",
@@ -221,5 +228,15 @@
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (resume only what the pause stopped). Changed lines read by the maintainer and two independent reviewers, nothing identifying."
+  },
+  "skills/working-holistically": {
+    "hash": "sha256:42c5aee6ca64f54bc2dfb4a87258e5a1a7b44921753ae57422db3ee1f3c73006",
+    "reviewed_on": "2026-12-26",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [
+      "skills/working-holistically/references/sources.md:link to unlisted domain:donellameadows.org",
+      "skills/working-holistically/references/sources.md:link to unlisted domain:thesystemsthinker.com"
+    ],
+    "notes": "Independently reviewed for identifying detail, facts against each cited source, safety and contradictions, and for usefulness on requests from unlike parts of life and work, including 42 written by someone who had not seen the skills. Every blocker, must-fix and should-fix finding was fixed, and the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses."
   }
 }

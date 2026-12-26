@@ -28,6 +28,7 @@ Blocked lines name the blocker and who or what clears it.
 ## How to fill it
 
 - One outcome per line. "Fix the form and update the number" is two lines.
+- The rows above are from a website job. For a family trip they might be "four seats together on the 10.00 train" (outcome), "tickets on both parents' phones" (destination) and "the booking opens in the rail app with the right names and date" (consumer check).
 - Destinations get their own lines. A correct change in a staging copy hasn't reached the destination.
 - Each outcome gets at least one consumer-path check. Write it as the action the user would take and what they would see.
 - Add a breadth line for the artifact type. See consumer-path-checks.md.
