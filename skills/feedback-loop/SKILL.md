@@ -1,11 +1,11 @@
 ---
 name: feedback-loop
-description: Use when a customer, colleague or supplier complains or suggests a change, when reviews, returns or survey answers need turning into improvements, after a trial run of a process, when starting with a new client or team, or when someone asks "what should we improve?". Judges which feedback matters to the business and its goals, fixes the step that caused it, checks real cases afterwards and tells whoever raised it.
+description: Use when a customer, member, pupil, colleague or supplier complains or suggests a change, when reviews, returns or survey answers need turning into improvements, after a trial run of a process, when starting with a new client or team, or when someone asks "what should we improve?". Judges which feedback matters to the business and its goals, fixes the step that caused it, checks real cases afterwards and tells whoever raised it.
 license: MIT
 metadata:
   summary: "Work out which feedback matters to the business and its goals, fix what caused it, then check the fix worked."
   author: TechTeamUp
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Feedback loop
@@ -15,6 +15,8 @@ A problem is feedback. It says that what came out isn't what somebody wanted, an
 Most feedback is wasted in one of four ways. Nobody noticed it. Someone fixed the one result and left the process that made it. Something was changed and nobody looked to see if it helped. Or the person who spoke up never heard back, so they stopped telling you.
 
 Not all feedback is equal. All of it gets heard, and only some of it should change anything. Judge each item against what the business is for and what it's trying to achieve before you fix it.
+
+"The business" here means whoever the process belongs to. A charity, school, club or household can use the same steps, with members, pupils, guests or family in place of customers.
 
 ## When to use
 

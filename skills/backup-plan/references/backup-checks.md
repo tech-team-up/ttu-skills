@@ -12,6 +12,14 @@ Start from what's live. Ask the hosting account, the database server, the storag
 - Work that only exists on one machine, such as code nobody has pushed
 - Work held in memory, which goes when the program stops
 
+## Where the copies are
+
+- Keep one on a different machine and in a different account. If the same login could delete both, one mistake or one stolen key takes the lot.
+- Look at the newest copy itself. A schedule that says "on" proves nothing.
+- Ask whether the owner could stand to lose everything since that copy.
+- Agree how often to test a restore, and do one after anything moves.
+- Protect copies as well as the original, because they hold the same private data.
+
 ## Taking a good copy
 
 - Use the database's own backup tool. Copying the files of a running database can give you a copy that won't open.

@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "The agent only says done when every part of the request has been checked where you'd look at it."
   author: TechTeamUp
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Done means verified
@@ -35,7 +35,7 @@ Skip it for a question answered in one reply.
    Check: each completed line points to its evidence.
 
 4. Verify on the consumer's path.
-   Run the entry point the user or the downstream system will use, with their account, permissions and data. A probe written for the occasion can read the same wrong place your setup wrote to, so both pass while the real tool fails. For a reported bug, re-run the user's failing case through their route. For a UI, check desktop and mobile widths, and light and dark themes where both exist, in a fresh browser session after purging the caches the change passes through (with each cache's own purge control). See `references/consumer-path-checks.md`.
+   Run the entry point the user or the downstream system will use, with their account, permissions and data. A probe written for the occasion can read the same wrong place your setup wrote to, so both pass while the real tool fails. For a reported bug, re-run the user's failing case through their route. For something arranged in the world, such as a booking, an order, a repair or an appointment, read the confirmation from whoever holds it and compare the name, date, place, price and terms with the request. For advice or a plan, check the person could act on it with what they have. For a UI, check desktop and mobile widths, and light and dark themes where both exist, in a fresh browser session after purging the caches the change passes through (with each cache's own purge control). See `references/consumer-path-checks.md`.
    Check: you ran what the user will run and saw what they will see.
 
 5. Verify breadth.
@@ -43,7 +43,7 @@ Skip it for a question answered in one reply.
    Check: every dimension has a result, even if the result is "not applicable".
 
 6. Read back every external write.
-   After writing to anything outside your workspace (a database row, a CMS page, a spreadsheet, a ticket, a deploy, a sent message), read the exact target back from the store that owns it. A 200 or 202 response proves the request arrived. Check that the new content is present and that superseded content is gone.
+   After writing to anything outside your workspace (a database row, a web page, a spreadsheet, a booking, an order, a form sent to an office, a deploy, a sent message), read the exact target back from the store that owns it. A 200 or 202 response proves the request arrived. Check that the new content is present and that superseded content is gone.
    Check: each write has a read-back showing the intended value in the intended place.
 
 7. Reconcile counts and totals.

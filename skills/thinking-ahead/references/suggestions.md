@@ -23,6 +23,8 @@ Strong. "Email the 140 people who bought seed potatoes last spring and agreed to
 
 The strong one says who, why and when. It rests on something the business already knows, and it can be answered with one yes.
 
+Strong, at home. "Renew your passport this week. It runs out on 3 October and you travel on 20 May, and the country you're visiting wants six months left on it (its government page, read today). Renewals are taking about four weeks. The form is filled in below with the fee shown, and it needs your photo. On a yes, I'll have it ready for you to pay and send today."
+
 ## The list
 
 Keep these for each idea.

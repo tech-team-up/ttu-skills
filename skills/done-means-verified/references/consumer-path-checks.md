@@ -4,7 +4,7 @@ The consumer is whoever uses the result next. That might be a person on a phone,
 
 ## Quality dimensions by artifact type
 
-Run a cheap check on every dimension, including the ones nobody mentioned. Most take one command.
+Run a cheap check on every dimension, including the ones nobody mentioned. Most take a minute.
 
 - Web page or UI. Content correct in the visible section, layout at desktop and mobile widths, light and dark themes where both exist, links, forms submitting end to end, images loading, console errors, keyboard access, caches cleared.
 - Document or article. Facts against sources, every cited number present on the cited page, structure, formatting, links, tone, completeness against the brief, spelling.
@@ -14,6 +14,9 @@ Run a cheap check on every dimension, including the ones nobody mentioned. Most 
 - Video or audio. Content, pacing, loudness, legibility of on-screen text, encode quality against the source, sync, no blank or flashing frames.
 - Integration or automation. A real event travels end to end, failures are reported somewhere a person reads, retries don't duplicate, the job runs from the scheduler and not only by hand.
 - Migration or import. Counts per table and per entity from both sides, a sample of real records opened as the user opens them, references (file URLs, IDs) in the format the destination expects, configuration that lived on the old system rebuilt on the new one.
+- Booking, order or appointment. Right person, date, time zone, place, quantity and price, a confirmation from the provider, how to cancel and by when, what to bring.
+- Advice, research or a plan. It answers the question asked, the sources were opened, assumptions are stated, it fits the person's budget, health, place and dates, and they can take the first step.
+- Physical work or an event. Seen in photos or by someone on site, measured against what was asked, safe to use, and whoever uses it next has the keys or instructions.
 
 ## Consumer-path checks
 

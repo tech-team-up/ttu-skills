@@ -2,6 +2,14 @@
 
 Caches and build output that can be rebuilt need no approval once you've checked nothing is using them. Deleting anything else for good does, unless the owner has already given it for this kind of thing. One clear list with sizes is easier to answer than twenty questions.
 
+## At the end of any job
+
+- Whoever makes a file, copy, test record or process decides when it goes, at the time they make it.
+- Remove what the task created, using the list of what it created. Finding test data by name misses some and catches real records.
+- Age doesn't prove something is finished. Check it isn't in use, isn't the only copy and isn't something the owner is keeping.
+- Stop only the processes this task started.
+- An unused licence, account, domain or credit may still be worth money. List it for the owner and leave it open.
+
 ## A disk that is nearly full
 
 1. Measure free space and how fast it's falling, so you know whether you have minutes or days.
@@ -47,6 +55,7 @@ Look also for copies nobody counted. A tool that changed format may have left it
 - It lists what it would do, does nothing without a separate switch, and records every deletion.
 - It reports what it skipped, why, and how big it was.
 - It leaves anything it doesn't recognise.
+- After switching off a job, look at its output folder a day or two later. The control panel can say it's gone while the machine still runs it.
 
 ## Leftovers to look for
 

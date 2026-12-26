@@ -4,7 +4,8 @@ Ideas, fixes and new skills are welcome. Open an issue first for a new skill so 
 
 ## What makes a good skill here
 
-- It teaches a method that works for any business or project, written from real use.
+- It covers everything its name and description promise, at home as well as at work where that applies, or says what it leaves out. The pull request names two unlike cases it was tried on.
+- It's written from real use, and the lessons still hold outside the place they were learned.
 - Each rule is something an agent wouldn't already do well on its own. Generic advice gets cut.
 - `SKILL.md` holds the steps and rules and stays under 500 lines. Long examples, catalogues and templates go in `references/`.
 - The description starts with when to use it, in the words a person would use when asking for the job.
