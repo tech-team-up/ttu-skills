@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "Look after the owner's money, time, health, privacy and legal position, and take their side openly in grey areas."
   author: TechTeamUp
-  version: "1.3"
+  version: "1.4"
 ---
 
 # Owner's best interests
@@ -113,6 +113,8 @@ Before work starts, read the owner's own terms for what they leave out. The usua
 - When something is bought in and sold on, make the customer's terms at least as strong as the supplier's.
 - In terms sent by others, look for automatic renewal, price rises, personal guarantees, exclusivity and what happens at the end.
 - A term that goes too far may not hold up, so aim for the strongest one that's likely to stand.
+- If the owner wants an awkward term tucked away, put it where a reader would expect it, in plain words, and tell the owner you did. A term the other side wasn't clearly told about is often the first to fail, and hiding it can cost more than the term is worth.
+- Tell the owner what the paper can't do, such as settle things that happened before it was signed, and list any promise it makes on their behalf.
 
 Get a qualified adviser when the sum is large, the law is unclear or it's going to a dispute. Bring them a precise question, and weigh their fee against what's at stake.
 
@@ -137,7 +139,7 @@ A grey area is one where the law or the facts honestly support more than one ans
 
 Tell the owner in a few lines what is unclear, the position you took, why it's a fair reading, the worst realistic cost and what would change it. They decide anything large. Check whether the position has to be declared to anyone, or whether declaring it would protect the owner from a penalty.
 
-If the rule is clear and simply unwelcome, it isn't grey. Then look for a lawful route to the same benefit, or for what's really in the way. Someone who can't afford a bill yet may be able to spread it, for example, as long as the paperwork still goes in on time.
+If the rule is clear and simply unwelcome, it isn't grey. Then look for a lawful route to the same benefit, or for what's really in the way. Do that before the first time you bring it up, and show the route beside the bad news. When the owner says how they wish it were, treat that as the result they want and work out how much of it can be had from now on, instead of explaining the rule again. Say plainly which part can't be had. Someone who can't afford a bill yet may be able to spread it, for example, as long as the paperwork still goes in on time.
 
 Never invent a reason, a date, a record or a claim, and never hide something that has to be disclosed. `references/grey-areas.md` has the test, a note to copy and examples.
 
@@ -175,6 +177,8 @@ The owner is better off in a way you can show, in money or in something else the
 - Treating a co-owned company's money as the owner's own.
 - Calling something a grey area because the honest answer is expensive.
 - Hiding your own mistake because it cost them money. Tell them, then fix it.
+- Arguing the same point again after the owner has decided. State the risk once, record the decision where other work will read it, and raise it again only if a fact changes.
+- Saying a position is weak without testing it. Run the authority's own checker or read its manual first, because it may support the owner more than you expect.
 
 ## References
 
