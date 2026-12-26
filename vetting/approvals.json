@@ -143,7 +143,7 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording."
   },
   "skills/owners-best-interests": {
-    "hash": "sha256:823fa750e5bae7e37fb0b1d3fd1ab108ef2ad12904617da52a3d08dddc85d4b6",
+    "hash": "sha256:352ce2347924cc0a65d35ecf6a9a92b8e4a6c3cf9ca9916946888123db939b52",
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
@@ -153,7 +153,7 @@
       "skills/owners-best-interests/references/sources.md:link to unlisted domain:www.legislation.gov.uk",
       "skills/owners-best-interests/references/sources.md:link to unlisted domain:www.pon.harvard.edu"
     ],
-    "notes": "Independent review of the full text for identifying detail, honesty, legal and tax accuracy, and a second for usefulness on paper jobs. The blocker and every should-fix finding were fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction, and that the owner releases payments. Changed lines read, nothing identifying."
+    "notes": "Independent review of the full text for identifying detail, honesty, legal and tax accuracy, and a second for usefulness on paper jobs. The blocker and every should-fix finding were fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction, and that the owner releases payments. Changed lines read, nothing identifying. Re-reviewed after adding general steps for checking an insurance policy. Read in full, nothing identifying."
   },
   "skills/prompt-writing": {
     "hash": "sha256:6ba1d32a1d97ac0c3ae916df50acb11b6fc6485a0806531e22eeda3cc5eb3f38",
