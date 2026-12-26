@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "Look after the owner's money and legal position, and take their side openly in grey areas."
   author: TechTeamUp
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Owner's best interests
@@ -101,7 +101,7 @@ Check: you know the price or terms at which the owner would rather walk away.
 
 Before work starts, read the owner's own terms for what they leave out. The usual gaps are cancellation, late payment, limits on liability, and who carries a supplier's cost when a customer pulls out.
 
-- Compare what the business now sells with what its insurance covers.
+- Compare what the business now sells with what its insurance covers (see `references/money-checks.md`).
 - When something is bought in and sold on, make the customer's terms at least as strong as the supplier's.
 - In terms sent by others, look for automatic renewal, price rises, personal guarantees, exclusivity and what happens at the end.
 - A term that goes too far may not hold up, so aim for the strongest one that's likely to stand.
