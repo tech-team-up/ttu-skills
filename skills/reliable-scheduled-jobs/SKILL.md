@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault."
   author: TechTeamUp
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Reliable scheduled jobs
@@ -39,6 +39,10 @@ Check: the brief says in one line what output a healthy run produces.
 ### 3. Alert on the real fault condition
 
 Measure the thing that hurts. For a feed, backup or sync that is staleness (the newest artefact is older than its schedule allows, or smaller than it should be). Run status lies in both directions. An alert that fires on normal behaviour is a fault in the job. Classify messages into "needs someone" and "progress" and test that classifier against real past messages before trusting it.
+
+A check has a third result besides healthy and faulty. It couldn't look. Keep the last known facts, let them age, and report the lost access separately if it goes on. Reading a failed look as "nothing there" either hides a fault or raises one for every item.
+
+Before switching on a check that covers many items, count how many it would flag on its first pass. Put one kind of problem in one report, or a rollout can open a job for every item at once.
 
 Add a dedupe key to any alert (one per fault per day, cleared when fixed) so an open fault doesn't re-alert every run. For a job-failure alert, key it on the job and the time of the failed run. A failed status often stays set until the next run, so keying on status alone re-files a handled failure every day.
 

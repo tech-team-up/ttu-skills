@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "The agent only says done when every part of the request has been checked where you'd look at it."
   author: TechTeamUp
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Done means verified
@@ -51,8 +51,8 @@ Skip it for a question answered in one reply.
    Check: every number in the report was computed from data in this turn and matches any declared total.
 
 8. Clean up test data.
-   The test records, accounts, invites, temporary files, debug flags, suppressed notifications and helper scripts this task created are part of the job. Remove them through the same tool or admin screen you created them with, and confirm they are gone. Remove only what this task created. If the user will want to look, keep one record labelled clearly as a demo and say where it is.
-   Check: a search for your test markers finds nothing, or only the labelled demo.
+   The test records, accounts, invites, temporary files, debug flags, suppressed notifications and helper scripts this task created are part of the job. Write down the ID of each one as you create it and work from that list, because a search by name misses some and catches real records. Remove them through the same tool or admin screen you created them with, and confirm they are gone. Remove only what this task created. If the user will want to look, keep one record labelled clearly as a demo and say where it is.
+   Check: every ID on the list is gone, apart from the labelled demo.
 
 9. Reconcile against the original request.
    Re-read the request as written. Your summary of it has already drifted. Mark every line verified (with evidence), cancelled (only if the user explicitly cancelled it) or open (with the concrete blocker and who or what can clear it). Never mark a line done because it was awkward to verify, and never reword a line to fit what you did.

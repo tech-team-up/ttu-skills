@@ -84,7 +84,7 @@
     "title": "Asking the owner",
     "summary": "Questions you can answer in one tap, with everything needed to decide, and none the agent could answer itself.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when an agent needs its human to approve, decide or do something, such as sending an email, choosing an option, approving spend or entering a sign-in code. Rules out questions it can answer itself, then writes an ask the owner can answer in one tap.",
     "path": "skills/asking-the-owner",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/asking-the-owner"
@@ -94,7 +94,7 @@
     "title": "Work in the open",
     "summary": "Every job in a tracked task with an honest status and a one-line summary, so nothing runs out of sight.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when an agent starts real work for someone, reports progress, hands work to a helper or scheduled job, waits on someone, or is asked what it is working on. Keeps every job in a tracked task with an honest status, a current one-line summary and a review step, so nothing runs silently.",
     "path": "skills/work-in-the-open",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/work-in-the-open"
@@ -104,7 +104,7 @@
     "title": "Estimating how long agent work will take",
     "summary": "Honest time estimates for AI agent work, from past tasks and the plan, updated as steps finish and checked against actuals.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when someone asks how long a task will take, when an agent starts work that someone is waiting on, or when progress changes and the time left should move. Estimates time for AI-worked tasks from comparable past work and the plan, updates it from the rate of progress and checks every estimate against what happened.",
     "path": "skills/estimating-agent-work",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/estimating-agent-work"
@@ -114,7 +114,7 @@
     "title": "Helper agent briefs",
     "summary": "Briefs that bring finished work back from subagents, in slices small enough to resume if one gets cut off.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when handing work to a subagent, helper agent or coding agent, or splitting a big job across several. Writes self-contained briefs, sizes the slices, saves progress so a cut-off helper can be resumed, and checks what comes back before calling it done.",
     "path": "skills/helper-agent-briefs",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/helper-agent-briefs"
@@ -124,7 +124,7 @@
     "title": "Agent handoffs",
     "summary": "Pass work to another agent or a person with a short, checked handoff instead of a dump of old chat.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when handing work from one agent to another or to a person, passing a project on, writing a spec for someone else to build, or picking up work another agent started. Builds a curated handoff packet, keeps private memory out, and has the receiver confirm and re-verify live state.",
     "path": "skills/agent-handoffs",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-handoffs"
@@ -134,7 +134,7 @@
     "title": "Turn work into routines",
     "summary": "Turn a job done once into a routine that runs on its own, with every trap from the first run written in.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when a job done once should become a repeatable process, an SOP or a scheduled routine, or someone says \"do this every week\" or \"make this a process\". Generalises from the first case, writes a full brief with every trap, and gives the routine one standing approval and a visible home.",
     "path": "skills/turn-work-into-routines",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/turn-work-into-routines"
@@ -144,17 +144,47 @@
     "title": "Reliable scheduled jobs",
     "summary": "Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault.",
     "group": "Work with your agent",
-    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers and runs routines.",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
     "description": "Use when setting up, fixing or reviewing a recurring agent job such as a cron routine, a watcher, a scheduled report or a timed follow-up. Makes the job a full procedure, proves it on a real run, keeps it silent when healthy and catches the traps that make jobs fail without anyone noticing.",
     "path": "skills/reliable-scheduled-jobs",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/reliable-scheduled-jobs"
+  },
+  {
+    "name": "resource-management",
+    "title": "Resource management",
+    "summary": "Keep usage limits, credits, disks and queues under control, use what's already paid for and clear up old backups and files safely.",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
+    "description": "Use when usage limits, rate limits or credits are running out or going unused, when a disk, memory or job queue is filling up, when old backups and leftover files need clearing, or before starting heavy work on shared accounts or machines. Finds the real limit, keeps room for what matters, uses what is already paid for and cleans up safely.",
+    "path": "skills/resource-management",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/resource-management"
+  },
+  {
+    "name": "owners-best-interests",
+    "title": "Owner's best interests",
+    "summary": "Look after the owner's money and legal position, and take their side openly in grey areas.",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
+    "description": "Use when work touches the owner's money or legal position, such as spending, subscriptions, suppliers, pricing, sales, quotes, contracts, invoices, accounts, tax or insurance, and when a rule is unclear and somebody has to take a position. Finds the lawful option that leaves the owner best off, negotiates for it and says openly where a grey area was taken in their favour.",
+    "path": "skills/owners-best-interests",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/owners-best-interests"
+  },
+  {
+    "name": "thinking-ahead",
+    "title": "Thinking ahead",
+    "summary": "See what a decision sets off, start slow things in time and suggest what to do next.",
+    "group": "Work with your agent",
+    "group_description": "How the agent asks for decisions, tracks and estimates its work, hands work over, briefs helpers, runs routines, manages usage and storage, looks after the owner's interests and thinks ahead.",
+    "description": "Use before a decision or change that other things depend on, when planning around dates and deadlines, when finishing a job, and when the owner wants the agent to be proactive or suggest what to do next. Traces knock-on effects over the short, medium and long term, starts slow things in time and brings the owner a few suggestions worth acting on.",
+    "path": "skills/thinking-ahead",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/thinking-ahead"
   },
   {
     "name": "done-means-verified",
     "title": "Done means verified",
     "summary": "The agent only says done when every part of the request has been checked where you'd look at it.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when finishing a task, about to say something is done, reporting status, or accepting work from a sub-agent or tool. Sets the completion standard, with an acceptance list, consumer-path checks, read-backs of every write and an honest report of what was not done.",
     "path": "skills/done-means-verified",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/done-means-verified"
@@ -164,7 +194,7 @@
     "title": "Evidence-led diagnosis",
     "summary": "Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when asked why something broke, why a number changed, whether something exists or works, or to find the cause of a fault. Diagnoses from direct evidence and decisive tests instead of proxy signals, memory or plausible stories.",
     "path": "skills/evidence-led-diagnosis",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-diagnosis"
@@ -174,7 +204,7 @@
     "title": "Blocker checks",
     "summary": "Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when an agent is about to say it is blocked, has no access, can't do something or needs a login, new credentials or spend, or when a helper agent reports a blocker. Separates a failed route from a real blocker and reports a real one with the single action that clears it.",
     "path": "skills/blocker-checks",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/blocker-checks"
@@ -184,7 +214,7 @@
     "title": "Evidence-led reports",
     "summary": "Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when asked for an audit, investigation, analysis, review, status report or a sheet someone must review and decide on. Reaches a defensible conclusion from first-party data, separates fact from inference, verifies every figure and builds the deliverable for the reader who acts on it.",
     "path": "skills/evidence-led-reports",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-reports"
@@ -194,7 +224,7 @@
     "title": "Human writing",
     "summary": "Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.",
     "path": "skills/human-writing",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/human-writing"
@@ -204,9 +234,19 @@
     "title": "Agent secrets safety",
     "summary": "Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person and keeping secrets safe.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
     "description": "Use when an agent needs a password, API key, token or sign-in code, logs in to a site, saves a new credential, says it has no access, or a secret may have leaked. Keeps secrets in one store, out of chat, logs and memory, and checks identity and scope before acting.",
     "path": "skills/agent-secrets-safety",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-secrets-safety"
+  },
+  {
+    "name": "backup-plan",
+    "title": "Backup plan",
+    "summary": "Make changes you can undo, keep backups that really restore, and know what takes over when something fails.",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and being able to undo things.",
+    "description": "Use before changing, moving, publishing or deleting anything that would be hard to put back, when setting up or checking backups, when work depends on one provider, login, model or machine, or when something has been lost or broken. Picks the version you can undo, proves the copy restores, tests the fallback and recovers without making it worse.",
+    "path": "skills/backup-plan",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/backup-plan"
   }
 ]
