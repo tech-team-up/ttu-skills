@@ -4,6 +4,9 @@
 # from this clone's own git config:  git config ttu.denylist /path/to/list
 # The Hermes Agent checkout for the install-scanner check comes from
 # TTU_HERMES_AGENT_DIR or:  git config ttu.hermesAgent /path/to/hermes-agent
+# Git sets these for a hook run from a worktree, and they would point every
+# git command below at this repo, the Hermes Agent update included.
+unset GIT_DIR GIT_WORK_TREE
 if [ -z "$TTU_SKILLS_DENYLIST" ]; then
   TTU_SKILLS_DENYLIST=$(git config --get ttu.denylist)
   export TTU_SKILLS_DENYLIST
