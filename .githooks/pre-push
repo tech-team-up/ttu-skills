@@ -16,8 +16,9 @@ if [ -z "$TTU_HERMES_AGENT_DIR" ]; then
   export TTU_HERMES_AGENT_DIR
 fi
 # Scan with the scanner users have now, not the one we had last month.
+# The speed limits give up on a download that has stalled for 30 seconds.
 if [ -n "$TTU_HERMES_AGENT_DIR" ] && [ -d "$TTU_HERMES_AGENT_DIR/.git" ]; then
-  if ! git -C "$TTU_HERMES_AGENT_DIR" pull -q --ff-only 2>/dev/null; then
+  if ! git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 -C "$TTU_HERMES_AGENT_DIR" pull -q --ff-only 2>/dev/null; then
     echo "pre-push: could not update the Hermes Agent checkout, scanning with the copy on disk." >&2
   fi
 fi
