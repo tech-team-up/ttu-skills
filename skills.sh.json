@@ -34,12 +34,13 @@
     },
     {
       "title": "Work you can trust",
-      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
       "skills": [
         "done-means-verified",
         "evidence-led-diagnosis",
         "blocker-checks",
         "evidence-led-reports",
+        "clear-documents",
         "human-writing",
         "agent-secrets-safety",
         "backup-plan"

@@ -194,7 +194,7 @@
     "title": "Done means verified",
     "summary": "The agent only says done when every part of the request has been checked where you'd look at it.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when finishing a task, about to say something is done, reporting status, or accepting work from a sub-agent or tool. Sets the completion standard, with an acceptance list, consumer-path checks, read-backs of every write and an honest report of what was not done.",
     "path": "skills/done-means-verified",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/done-means-verified"
@@ -204,7 +204,7 @@
     "title": "Evidence-led diagnosis",
     "summary": "Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when asked why something broke, why a number changed, whether something exists or works, or to find the cause of a fault. Diagnoses from direct evidence and decisive tests instead of proxy signals, memory or plausible stories.",
     "path": "skills/evidence-led-diagnosis",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-diagnosis"
@@ -214,7 +214,7 @@
     "title": "Blocker checks",
     "summary": "Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when an agent is about to say it is blocked, has no access, can't do something or needs a login, new credentials or spend, or when a helper agent reports a blocker. Separates a failed route from a real blocker and reports a real one with the single action that clears it.",
     "path": "skills/blocker-checks",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/blocker-checks"
@@ -224,17 +224,27 @@
     "title": "Evidence-led reports",
     "summary": "Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when asked for an audit, investigation, analysis, review, status report or a sheet someone must review and decide on. Reaches a defensible conclusion from the closest source to each fact, separates fact from inference, verifies every figure and builds the deliverable for the reader who acts on it.",
     "path": "skills/evidence-led-reports",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/evidence-led-reports"
+  },
+  {
+    "name": "clear-documents",
+    "title": "Clear documents",
+    "summary": "Documents a busy reader understands in one pass, from a quote or report to instructions, a letter or a handbook.",
+    "group": "Work you can trust",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
+    "description": "Use when asked to write or fix anything people will read without the writer there to explain it, such as a report, proposal, quote, deck, plan or one-pager, and also instructions, a letter, a notice, bad news, a guide or a handbook. Works out what the reader must know or do first, puts it in the right order, picks the right chart, table or sentence for each message and checks the finished pages before they go out.",
+    "path": "skills/clear-documents",
+    "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/clear-documents"
   },
   {
     "name": "human-writing",
     "title": "Human writing",
     "summary": "Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.",
     "path": "skills/human-writing",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/human-writing"
@@ -244,7 +254,7 @@
     "title": "Agent secrets safety",
     "summary": "Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when an agent needs a password, API key, token or sign-in code, logs in to a site, saves a new credential, says it has no access, or a secret may have leaked. Keeps secrets in one store, out of chat, logs and memory, and checks identity and scope before acting.",
     "path": "skills/agent-secrets-safety",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/agent-secrets-safety"
@@ -254,7 +264,7 @@
     "title": "Backup plan",
     "summary": "Have a way back and another way forward for anything that matters, and know when to switch.",
     "group": "Work you can trust",
-    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, writing like a person, keeping secrets safe and having a backup plan.",
+    "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
     "description": "Use when a plan, change or arrangement matters and might not go as hoped, such as an event, a trip, a campaign, a launch, a budget, a supplier, a key person, a website or a move, before doing something hard to undo, when setting up or checking backups, or when something has just gone wrong. Finds what it all rests on, keeps a way back and another way forward, and sets the point to switch.",
     "path": "skills/backup-plan",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/backup-plan"
