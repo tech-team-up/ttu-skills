@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "Scheduled jobs that prove they ran, stay quiet when all is well and speak up only on a real fault."
   author: TechTeamUp
-  version: "1.2"
+  version: "1.3"
 ---
 
 # Reliable scheduled jobs
@@ -61,6 +61,8 @@ Timezone traps.
 Check: write out the next three run times in the owner's local time and confirm they are what was asked.
 
 ### 5. Put a timed step on the scheduler
+
+First check that the date is real (see thinking-ahead, step 4). A step that nothing outside fixes is done now, not scheduled.
 
 A step due later (a send, a chase, a check, a publish) is a scheduled one-off job that does the step and reports if it fails. It is never a process that sleeps until then. A sleeping process dies on the next restart, holds the task open for days and can't be seen from the schedule. Avoid transient timers that vanish on reboot for anything dated beyond today.
 

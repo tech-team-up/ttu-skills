@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "See what a decision sets off, start slow things in time and suggest what to do next."
   author: TechTeamUp
-  version: "1.2"
+  version: "1.3"
 ---
 
 # Thinking ahead
@@ -81,6 +81,8 @@ Check: every coming date has a start date for its slowest part.
 Split each job in two. Drafts, quotes, research, forms and tests can happen today. Paying, signing, sending and announcing happen when they're needed, with a dated job so they aren't forgotten.
 
 This stops proactive from turning into pushy. If someone gave a date for their answer, wait for it. If the work is yours and nothing blocks it, start now, because an agent has no reason to spread a day's work over a month.
+
+Before you put work off to a later date, name what outside you fixes that date. It could be another party's own date, a real event, the owner's words, an outside limit or a test that has to run its length. If you can't name one, you picked the date yourself, so do the work now. Anything that needs the owner's yes, such as paying or sending, still waits for it. If only the last step is fixed, do everything before it now and schedule that step alone. Write the reason beside the date, so the owner can question it. If the date moves, it needs a new reason.
 
 Check: nothing is waiting that could be prepared, and nothing was committed before it had to be.
 

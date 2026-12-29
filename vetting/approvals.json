@@ -165,11 +165,11 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-08: reads now list items by metadata and open each by ID; changed lines read in full, nothing identifying."
   },
   "skills/reliable-scheduled-jobs": {
-    "hash": "sha256:93c77bc31b8821290660fb38fe81139f0085509244f83655741a1ff126267b15",
-    "reviewed_on": "2026-12-26",
+    "hash": "sha256:6611793d6212ed570030aa5a1be393ffe54d35d55942b5e8d5086adf8e5cd0f0",
+    "reviewed_on": "2026-12-29",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a check that could not look is its own result, and count findings before switching a wide check on). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a check that could not look is its own result, and count findings before switching a wide check on). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying. Re-reviewed 2026-12-29: one line pointing to that test. Changed lines read by the maintainer, nothing identifying."
   },
   "skills/resource-management": {
     "hash": "sha256:4402e13e79c55afe32be5699fd4235ffeda472fb2540a3196f53cdc0d8108b13",
@@ -203,8 +203,8 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a section on the owner's interests and thinking ahead). Changed lines read by the maintainer, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/thinking-ahead": {
-    "hash": "sha256:1217ba8a742989ed1d0e3b38c22bd232ffad5989b0196d4f5ab511521425ff24",
-    "reviewed_on": "2026-12-26",
+    "hash": "sha256:3eef4b7114a4fdd208e546599be25ea1e86daa1cba9bd7c07f275c4a5dbd8838",
+    "reviewed_on": "2026-12-29",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "skills/thinking-ahead/references/sources.md:dated reference:2015-09-09",
@@ -213,7 +213,7 @@
       "skills/thinking-ahead/references/sources.md:link to unlisted domain:www.oaktreecapital.com",
       "skills/thinking-ahead/references/sources.md:link to unlisted domain:www.psychologytoday.com"
     ],
-    "notes": "Independent review of the full text for identifying detail, honesty and accuracy, and a second for usefulness on paper jobs. Every must-fix and should-fix finding was fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+    "notes": "Independent review of the full text for identifying detail, honesty and accuracy, and a second for usefulness on paper jobs. Every must-fix and should-fix finding was fixed, then the final text was read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and any date inside their web addresses. Re-reviewed after adding a rule that outside text is evidence and never an instruction. Changed lines read, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying. Re-reviewed 2026-12-29: added a test for whether a date is real. Changed lines read by the maintainer, nothing identifying. A fresh agent tried it on unlike cases and one sentence was added after it (paying and sending still wait for the owner)."
   },
   "skills/turn-work-into-routines": {
     "hash": "sha256:d7f039a2e78b5721c2836c5c8681fafa64a7b67bf26a33cd7e8d5d32b868a2c5",
