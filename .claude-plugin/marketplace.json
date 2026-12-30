@@ -47,7 +47,7 @@
     },
     {
       "name": "trustworthy-work",
-      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making things hard to get wrong, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -55,6 +55,7 @@
         "./skills/evidence-led-diagnosis",
         "./skills/blocker-checks",
         "./skills/evidence-led-reports",
+        "./skills/mistake-proofing",
         "./skills/clear-documents",
         "./skills/human-writing",
         "./skills/agent-secrets-safety",

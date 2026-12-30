@@ -180,7 +180,8 @@ def hermes_scan(findings, required):
     try:
         from tools.skills_guard import scan_skill, should_allow_install
     except Exception as exc:  # any import failure means the check did not run
-        sys.exit(f"vet: could not load the Hermes install scanner from {path}: {exc}")
+        sys.exit(f"vet: could not load the Hermes install scanner from {path}: {exc}. It needs the whole checkout and "
+                 f"ruamel.yaml, which this Python ({sys.executable}) may not have. See VETTING.md, Enforcing it on every push.")
     try:
         rev = subprocess.run(["git", "-C", str(path), "log", "-1", "--format=%h %cs"],
                              capture_output=True, text=True, timeout=10).stdout.strip() or "unknown version"

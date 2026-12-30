@@ -95,9 +95,12 @@ Maintainers install the repo's hook once per clone.
 git config core.hooksPath .githooks
 git config ttu.denylist /path/to/private-term-list
 git config ttu.hermesAgent /path/to/hermes-agent
+git config ttu.python /path/to/python
 ```
 
-The last line points at a clone of the [Hermes Agent source](https://github.com/NousResearch/hermes-agent). `.githooks/pre-push` updates that clone first, so each push is scanned by the version users have now, then runs `scripts/vet.py --gate` and stops the push if it fails.
+The scanner needs the `ruamel.yaml` package. The last line names a Python that has it, such as one in its own virtual environment, and can be left out if your usual `python3` does.
+
+The line before it points at a clone of the [Hermes Agent source](https://github.com/NousResearch/hermes-agent). `.githooks/pre-push` updates that clone first, so each push is scanned by the version users have now, then runs `scripts/vet.py --gate` and stops the push if it fails.
 
 ## Outside contributions
 
