@@ -15,8 +15,8 @@
     {
       "title": "Work you can trust",
       "slug": "trustworthy-work",
-      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
-      "skills": ["done-means-verified", "evidence-led-diagnosis", "blocker-checks", "evidence-led-reports", "clear-documents", "human-writing", "agent-secrets-safety", "backup-plan"]
+      "description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making things hard to get wrong, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
+      "skills": ["done-means-verified", "evidence-led-diagnosis", "blocker-checks", "evidence-led-reports", "mistake-proofing", "clear-documents", "human-writing", "agent-secrets-safety", "backup-plan"]
     }
   ]
 }

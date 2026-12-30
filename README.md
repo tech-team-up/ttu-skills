@@ -80,6 +80,7 @@ clawhub install @tech-team-up/human-writing
 - [evidence-led-diagnosis](skills/evidence-led-diagnosis/SKILL.md). Find the real cause of a fault with tests that could prove the agent wrong, then fix it at the source.
 - [blocker-checks](skills/blocker-checks/SKILL.md). Before the agent says it's stuck or has no access, it tries every route it's allowed and checks the evidence.
 - [evidence-led-reports](skills/evidence-led-reports/SKILL.md). Reports where every figure is checked against its source, facts are kept apart from guesses and gaps are named.
+- [mistake-proofing](skills/mistake-proofing/SKILL.md). Makes anything hard to get wrong, by changing the thing instead of telling people to be careful.
 - [clear-documents](skills/clear-documents/SKILL.md). Documents a busy reader understands in one pass, from a quote or report to instructions, a letter or a handbook.
 - [human-writing](skills/human-writing/SKILL.md). Writing that reads like a person wrote it and says only what the reader needs, drafted from real facts in a real voice.
 - [agent-secrets-safety](skills/agent-secrets-safety/SKILL.md). Passwords, keys and sign-in codes kept out of chat, logs and memory, with the narrowest access for each job.
