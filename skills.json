@@ -252,10 +252,10 @@
   {
     "name": "human-writing",
     "title": "Human writing",
-    "summary": "Writing that reads like a person wrote it. Drafts from a facts brief in a real voice, then lints for AI tells.",
+    "summary": "Writing that reads like a person wrote it and says only what the reader needs, drafted from real facts in a real voice.",
     "group": "Work you can trust",
     "group_description": "Finishing properly, finding real causes, checking blockers, reporting on evidence, making documents clear, writing like a person, keeping secrets safe and having a backup plan.",
-    "description": "Use when writing anything a person will read, such as an email, reply, outreach message, page, post, article or status update, and it must sound like a person wrote it. Writes from a facts brief in a real voice, cuts the shapes that give AI away and lints the draft before it goes out.",
+    "description": "Use when writing or simplifying anything a person will read, such as an email, reply, outreach message, page, post, article or status update, or when told a draft is too long, too detailed or sounds like AI. Writes from a facts brief in a real voice, decides how much this reader needs, cuts the shapes that give AI away and lints the draft before it goes out.",
     "path": "skills/human-writing",
     "url": "https://github.com/tech-team-up/ttu-skills/tree/main/skills/human-writing"
   },

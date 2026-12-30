@@ -25,6 +25,15 @@ These come from comparing drafts written different ways, judged by readers first
 - Open-source rewriting skills converge on the same top tells. The humanizer skill names contrast formulas, one-line closers, deep-sounding sayings, staged run-ups and arguing with no one. https://github.com/blader/humanizer and https://github.com/hardikpandya/stop-slop
 - The antislop paper shows some slop patterns appear over a thousand times more often in model output than in human text, and recommends building your own slop list measured against human baselines. https://arxiv.org/abs/2510.15061
 
+## How much to say
+
+- The US Securities and Exchange Commission's Plain English Handbook says plain English doesn't mean deleting complex information. It means working out what the reader needs to make a decision before choosing words. In its preface Warren Buffett says he writes for his two sisters, who are intelligent and aren't experts in finance. https://www.sec.gov/pdf/handbook.pdf
+- Paul Grice's account of conversation has two halves here. Say as much as is required, and no more than is required. https://plato.stanford.edu/entries/grice/
+- Steven Pinker blames much bad explaining on the curse of knowledge, where a writer forgets that others don't know what they know. That's why a newcomer gets the idea explained. https://news.harvard.edu/gazette/story/2012/11/exorcising-the-curse-of-knowledge/
+- Adams and colleagues found that people asked to improve something mostly add to it. Told that taking away was allowed, more of them did. https://www.nature.com/articles/s41586-021-03380-y
+- Nielsen Norman Group's progressive disclosure shows the few things most people need and offers the rest on request. https://www.nngroup.com/articles/progressive-disclosure/
+- The maintainers ran ten unlike jobs with and without this step, and a judge who didn't know which was which compared them. Facts the reader could do without fell from 19 to 4, and the judge found nothing needed had been left out. It preferred the version with the step in five pairs, the one without in four, and called one level. One small test.
+
 ## Voice from real samples
 
 - Wang and colleagues tested style imitation across hundreds of real authors. Few-shot samples beat zero-shot clearly. Email is the easiest genre to imitate and informal posts the hardest. Gains flatten after about five samples. Samples chosen to match the topic of the new piece reduced style fidelity, so diverse samples work better. A real human-written opening raised the share of outputs judged human. https://arxiv.org/abs/2509.14543
@@ -44,6 +53,7 @@ These come from comparing drafts written different ways, judged by readers first
 ## How the rules map to the evidence
 
 - Facts brief and no invented detail come from the regression-to-the-mean root cause, the generic-line and invented-detail complaints, and practitioners front-loading human input.
+- Deciding how much to say comes from the plain English handbook, Grice and the finding that people fix things by adding.
 - Writing fresh from notes comes from the finding that edited AI text keeps its signal.
 - Real samples on different topics come from the imitation study and prompting guidance.
 - Cutting the contrast formula is supported by every source, at every quality level.

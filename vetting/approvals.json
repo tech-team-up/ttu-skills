@@ -1,14 +1,14 @@
 {
   "repo": {
-    "hash": "sha256:ff044d44dba1746e429afef220f67a7774df3ddf4343f46325e5ee822de25311",
-    "reviewed_on": "2026-12-29",
+    "hash": "sha256:34ea43f455856fa070b1ca077c273145a514117054b015192584e2a965e51fe6",
+    "reviewed_on": "2026-12-30",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
-      "VETTING.md:money amount:£10",
+      "VETTING.md:money amount:\u00a310",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying. Re-reviewed 2026-12-30: index text for human-writing only."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -115,13 +115,19 @@
     "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: small addition (a cap in a brief is only a request). Changed lines read by the maintainer and two independent reviewers, nothing identifying. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
   },
   "skills/human-writing": {
-    "hash": "sha256:4f9c5c4675c428458c1429d0bf1e76bb78202f38820eee93e22fbb3de37d5bae",
-    "reviewed_on": "2026-12-26",
+    "hash": "sha256:3d1427f77ad2baad54107bb8dd0bb2afa4e9add94b87111a7a7c625c74065246",
+    "reviewed_on": "2026-12-30",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
-      "skills/human-writing/references/evidence.md:link to unlisted domain:graphite.io"
+      "skills/human-writing/references/evidence.md:link to unlisted domain:graphite.io",
+      "skills/human-writing/references/evidence.md:link to unlisted domain:www.sec.gov",
+      "skills/human-writing/references/evidence.md:link to unlisted domain:plato.stanford.edu",
+      "skills/human-writing/references/evidence.md:link to unlisted domain:news.harvard.edu",
+      "skills/human-writing/references/evidence.md:link to unlisted domain:www.nature.com",
+      "skills/human-writing/references/evidence.md:link to unlisted domain:www.nngroup.com",
+      "skills/human-writing/references/evidence.md:watch term:stanford.edu"
     ],
-    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source. Re-reviewed 2026-12-03 after the tell_lint.py usage line moved from an echo pipe to a stdin redirect (Hermes install scan) and a section on how it differs from humaniser skills was added. Changed files read in full; lint claims checked against tell_lint.py. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying."
+    "notes": "Read in full by two independent reviewers looking for anything identifying, then by the maintainer. All findings fixed before this record. graphite.io is a public study of AI-written content, cited as a source. Re-reviewed 2026-12-03 after the tell_lint.py usage line moved from an echo pipe to a stdin redirect (Hermes install scan) and a section on how it differs from humaniser skills was added. Changed files read in full; lint claims checked against tell_lint.py. Re-reviewed 2026-12-07 after Snyk agent-scan findings (W007/W011/W013): every changed line read in full for identifying detail, new text adds only safety rules and narrower wording. Re-reviewed 2026-12-26: widened so it fits every kind of case its name promises. Changed lines read by the maintainer and an independent reviewer, nothing identifying. Re-reviewed 2026-12-30: added deciding how much to say, with its reference and sources. Every changed line read by the maintainer and by an independent privacy reader, nothing identifying. New links are public sources."
   },
   "skills/learn-from-practitioners": {
     "hash": "sha256:5d9b33cda9e955f822745968454c1703f10a9a9416fb2c8edfacc620c3dfdd69",
@@ -176,8 +182,8 @@
     "reviewed_on": "2026-12-26",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
-      "skills/resource-management/references/kinds-of-resource.md:money amount:£120",
-      "skills/resource-management/references/kinds-of-resource.md:money amount:£700,",
+      "skills/resource-management/references/kinds-of-resource.md:money amount:\u00a3120",
+      "skills/resource-management/references/kinds-of-resource.md:money amount:\u00a3700,",
       "skills/resource-management/references/sources.md:dated reference:2017-08-08",
       "skills/resource-management/references/sources.md:link to unlisted domain:aws.amazon.com",
       "skills/resource-management/references/sources.md:link to unlisted domain:donellameadows.org",
@@ -244,10 +250,10 @@
     "reviewed_on": "2026-12-28",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
-      "skills/clear-documents/SKILL.md:money amount:£26,000",
+      "skills/clear-documents/SKILL.md:money amount:\u00a326,000",
       "skills/clear-documents/SKILL.md:unlisted domain:gov.uk",
       "skills/clear-documents/references/other-documents.md:unlisted domain:gov.uk",
-      "skills/clear-documents/references/showing-data.md:money amount:£26,000",
+      "skills/clear-documents/references/showing-data.md:money amount:\u00a326,000",
       "skills/clear-documents/references/sources.md:link to unlisted domain:alanweiss.com",
       "skills/clear-documents/references/sources.md:link to unlisted domain:armypubs.army.mil",
       "skills/clear-documents/references/sources.md:link to unlisted domain:diataxis.fr",
@@ -270,17 +276,17 @@
       "skills/clear-documents/references/sources.md:link to unlisted domain:www.storytellingwithdata.com",
       "skills/clear-documents/references/sources.md:link to unlisted domain:www.winwithoutpitching.com",
       "skills/clear-documents/references/sources.md:link to unlisted domain:www.youtube.com",
-      "skills/clear-documents/references/worked-example.md:money amount:£18,000",
-      "skills/clear-documents/references/worked-example.md:money amount:£22,000",
-      "skills/clear-documents/references/worked-example.md:money amount:£26,000",
-      "skills/clear-documents/references/worked-example.md:money amount:£30,000",
-      "skills/clear-documents/scripts/doc_lint.py:money amount:£20,000",
-      "skills/clear-documents/scripts/doc_lint.py:money amount:£26,000",
+      "skills/clear-documents/references/worked-example.md:money amount:\u00a318,000",
+      "skills/clear-documents/references/worked-example.md:money amount:\u00a322,000",
+      "skills/clear-documents/references/worked-example.md:money amount:\u00a326,000",
+      "skills/clear-documents/references/worked-example.md:money amount:\u00a330,000",
+      "skills/clear-documents/scripts/doc_lint.py:money amount:\u00a320,000",
+      "skills/clear-documents/scripts/doc_lint.py:money amount:\u00a326,000",
       "skills/clear-documents/scripts/doc_lint.py:phone number:01632 960000",
       "skills/clear-documents/scripts/test_doc_lint.py:dated reference:1 March 2027",
       "skills/clear-documents/scripts/test_doc_lint.py:dated reference:31 March 2027",
-      "skills/clear-documents/scripts/test_doc_lint.py:money amount:£26,000",
-      "skills/clear-documents/scripts/test_doc_lint.py:money amount:£30,000",
+      "skills/clear-documents/scripts/test_doc_lint.py:money amount:\u00a326,000",
+      "skills/clear-documents/scripts/test_doc_lint.py:money amount:\u00a330,000",
       "skills/clear-documents/scripts/test_doc_lint.py:phone number:01632 960000"
     ],
     "notes": "New skill. Read in full by cold reviewers over several rounds (identifying detail, facts against each cited source, safety, the lint) and used on paper on requests from unlike parts of work and life, ten of them written by someone who had not seen the skill. Every blocker, must-fix and should-fix finding was fixed, and the final text was read in full by the maintainer. Accepted items: invented example prices, a fictional company registration line and reserved test phone number, test dates, and links to the public sources the skill cites."
@@ -295,7 +301,7 @@
       "skills/reading-examples/references/sources.md:link to unlisted domain:tallinzen.net",
       "skills/reading-examples/references/sources.md:link to unlisted domain:www.law.cornell.edu",
       "skills/reading-examples/references/sources.md:link to unlisted domain:www.law.uh.edu",
-      "skills/reading-examples/references/worked-examples.md:money amount:£45"
+      "skills/reading-examples/references/worked-examples.md:money amount:\u00a345"
     ],
     "notes": "Independently reviewed for identifying detail, for use to the letter on ordinary requests, and against each cited source, then re-reviewed after the fixes with no blocker left. Tested with and without the skill on cases that were not used to write it, including 40 written by someone who had not seen it. Final text read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources, an ID inside one of those links and an invented price."
   }
