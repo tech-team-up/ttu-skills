@@ -34,6 +34,19 @@ Open the sections that apply. These are choices to pick from, and you won't need
 - Give the thing the name they'd look for. If it's listed under another name, make both names find it.
 - Don't leave a blank, a zero or a dash to be guessed at. Write what it means, such as "Not measured yet".
 
+## Signing in and accounts
+
+- Let people sign in with what they already know, such as their phone number, and take either a number or an email in one box. Numbers get mistyped and change hands, so prove one is theirs before it opens an account.
+- Send a short code they can type where they are. A link that opens somewhere else loses people, above all on a phone.
+- Make it work the first time they try it. A quicker way in that has to be switched on first fails for the person who needed it.
+- Keep them signed in on their own phone, with a clear way to sign out for shared ones.
+- After signing in, show the thing they came for. Don't send them to a profile page.
+- Turn a long profile form into a short list. Each line says what's set now and opens only its own boxes, with its own save. People save a long form again and again when they can't tell if they've finished.
+- Check only the line they're saving. An old answer somewhere else shouldn't refuse it.
+- Say "Saved" on the line itself, not at the top of the page.
+- Let one tick stand for many, such as a whole area, for people who'd otherwise tick every town.
+- If someone says it's too hard, count what they really did, such as tries, repeat saves and how long it took. They'll seldom tell you which box it was.
+
 ## Settings, defaults and choices
 
 - Choose the default as if nobody will ever change it, because many won't. It should suit the person using it.

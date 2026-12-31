@@ -5,7 +5,7 @@ license: MIT
 metadata:
   summary: "Makes anything hard to get wrong, by changing the thing instead of telling people to be careful."
   author: TechTeamUp
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Mistake-proofing
@@ -61,6 +61,7 @@ Go through every step as a first-timer, in the worst likely conditions. That may
 - Does it need something they haven't got, such as a key, a login, a tool, a name, a second choice?
 - Will they know it worked, or know that it didn't?
 - What happens to someone who stops halfway?
+- Would someone who hates forms and reads slowly get through it? Count the boxes and the screens.
 
 Try the steps yourself where that's safe and allowed, with the same access they'll have. Use a test copy for anything live. If you can't, say which ones are untried. Steps that nobody has followed are a common fault in instructions.
 
@@ -154,6 +155,6 @@ You can say what went wrong and why, and the fix is as high on the list as it ca
 
 ## References
 
-- `references/by-kind.md` has the fixes that work for objects and signs, forms and screens, settings and choices, words, sending and paying and deleting, routines and handovers, emergencies, and tools and agents.
+- `references/by-kind.md` has the fixes that work for objects and signs, forms and screens, signing in and accounts, settings and choices, words, sending and paying and deleting, routines and handovers, emergencies, and tools and agents.
 - `references/worked-examples.md` shows four unlike cases, with the usual answer beside the better one.
 - `references/sources.md` lists who the method comes from, how good the evidence is, and claims that get repeated but don't hold up.
