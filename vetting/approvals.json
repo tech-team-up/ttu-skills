@@ -1,14 +1,14 @@
 {
   "repo": {
     "hash": "sha256:117598679b920d888fdead3afa847e8f43d2f898d92bbd7b3257a88c352d47f8",
-    "reviewed_on": "2026-12-30",
+    "reviewed_on": "2026-12-31",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
       "VETTING.md:money amount:\u00a310",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying. Re-reviewed 2026-12-30: index text for human-writing only. Re-reviewed the same day: mistake-proofing listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook can name the Python the scanner needs, and a missing part says what to do."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying. Re-reviewed 2026-12-30: index text for human-writing only. Re-reviewed the same day: mistake-proofing listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook can name the Python the scanner needs, and a missing part says what to do. Re-reviewed 2026-12-31: index text for mistake-proofing only."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -306,8 +306,8 @@
     "notes": "Independently reviewed for identifying detail, for use to the letter on ordinary requests, and against each cited source, then re-reviewed after the fixes with no blocker left. Tested with and without the skill on cases that were not used to write it, including 40 written by someone who had not seen it. Final text read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources, an ID inside one of those links and an invented price."
   },
   "skills/mistake-proofing": {
-    "hash": "sha256:496d824363fcf2b7daaa5ab7c5da5a673e1b0d51bd23403f3b484f7e80b44b7f",
-    "reviewed_on": "2026-12-30",
+    "hash": "sha256:d92cbc81c9215805fb21e993039c5ce2bdc4ad445253768886eacd13220d6576",
+    "reviewed_on": "2026-12-31",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "skills/mistake-proofing/references/sources.md:dated reference:2008-03-30",
@@ -340,6 +340,6 @@
       "skills/mistake-proofing/references/sources.md:watch term:anthropic.com",
       "skills/mistake-proofing/references/sources.md:watch term:stanford.edu"
     ],
-    "notes": "Independently reviewed three times for unsafe advice, identifying detail and use to the letter, and each cited link opened against its claim. Tested with and without the skill on 28 cases written by someone who had not seen it. Final text read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources, an ID and a date inside those links."
+    "notes": "Independently reviewed three times for unsafe advice, identifying detail and use to the letter, and each cited link opened against its claim. Tested with and without the skill on 28 cases written by someone who had not seen it. Final text read in full by the maintainer. Examples are invented. Version 1.1 adds a section on signing in and accounts, every added line read by the maintainer. Accepted: links to the cited public sources, an ID and a date inside those links."
   }
 }
