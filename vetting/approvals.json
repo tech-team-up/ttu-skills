@@ -1,14 +1,14 @@
 {
   "repo": {
-    "hash": "sha256:117598679b920d888fdead3afa847e8f43d2f898d92bbd7b3257a88c352d47f8",
-    "reviewed_on": "2026-12-31",
+    "hash": "sha256:a304c667e1e3c462d55f6f2caa3731833c499be86f086c98d5fe766f32f47005",
+    "reviewed_on": "2027-01-02",
     "reviewer": "TechTeamUp maintainers",
     "accepted": [
       "VETTING.md:dot-folder path:~/.config",
       "VETTING.md:money amount:\u00a310",
       "vetting/allowed-domains.txt:watch term:anthropic.com"
     ],
-    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying. Re-reviewed 2026-12-30: index text for human-writing only. Re-reviewed the same day: mistake-proofing listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook can name the Python the scanner needs, and a missing part says what to do. Re-reviewed 2026-12-31: index text for mistake-proofing only."
+    "notes": "Repo files read in full. Accepted items: a generic ~/.config path and an invented example price in VETTING.md, anthropic.com on the public allowlist. Re-reviewed 2026-12-03 after adding the install-scanner check to vet.py, VETTING.md and the push hook, and replacing the README hand-copy line. Changed files read in full. Re-reviewed 2026-12-04 after adding SECURITY.md (private reporting through GitHub only, no email address). Changed files read in full. Re-reviewed 2026-12-07: index regenerated for one skill description wording change and the skill review records updated. Re-reviewed 2026-12-14: index files regenerated to list estimating-agent-work and add \"estimates\" to the Work with your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-24: index files regenerated to list feedback-loop and add feedback to the Build and improve your agent group description; every changed line read, nothing identifying. Re-reviewed 2026-12-26: index files regenerated to list resource-management, backup-plan, owners-best-interests and thinking-ahead, and two group descriptions extended; every changed line read, nothing identifying. Re-reviewed the same day: index versions regenerated. Re-reviewed 2026-12-26: working-holistically listed, summaries regenerated, contributing guide asks for unlike test cases. Every changed line read, nothing identifying. Index versions regenerated again the same day. Re-reviewed 2026-12-28: clear-documents listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook now updates the install scanner correctly from a git worktree. Re-reviewed 2026-12-29: reading-examples listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying. Re-reviewed 2026-12-30: index text for human-writing only. Re-reviewed the same day: mistake-proofing listed in the Work you can trust group and that group description extended. Every changed line read, nothing identifying. The push hook can name the Python the scanner needs, and a missing part says what to do. Re-reviewed 2026-12-31: index text for mistake-proofing only. Re-reviewed 2027-01-02: keep-it-simple listed in the Work with your agent group and that group description extended. Every changed line read, nothing identifying."
   },
   "skills/agent-handoffs": {
     "hash": "sha256:cec673d57fe8133fba6414e55968c943e033d9976dfc5027573244083ae06b75",
@@ -341,5 +341,30 @@
       "skills/mistake-proofing/references/sources.md:watch term:stanford.edu"
     ],
     "notes": "Independently reviewed three times for unsafe advice, identifying detail and use to the letter, and each cited link opened against its claim. Tested with and without the skill on 28 cases written by someone who had not seen it. Final text read in full by the maintainer. Examples are invented. Version 1.1 adds a section on signing in and accounts, every added line read by the maintainer. Accepted: links to the cited public sources, an ID and a date inside those links."
+  },
+  "skills/keep-it-simple": {
+    "hash": "sha256:91564055f0920b27df83b9b07d3e2f1ada11e9a86b298731377893ccc731f421",
+    "reviewed_on": "2027-01-02",
+    "reviewer": "TechTeamUp maintainers",
+    "accepted": [
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:ai.stanford.edu",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:arstechnica.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:basecamp.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:democrats-transportation.house.gov",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:gds.blog.gov.uk",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:longform.asmartbear.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:martinfowler.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:muskwiki.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:scheibehenne.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.cnbc.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.intercom.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.mountaingoatsoftware.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.nature.com",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.sec.gov",
+      "skills/keep-it-simple/references/sources.md:link to unlisted domain:www.uxmatters.com",
+      "skills/keep-it-simple/references/sources.md:money amount:$460m",
+      "skills/keep-it-simple/references/sources.md:watch term:stanford.edu"
+    ],
+    "notes": "Independently reviewed for identifying detail, for use to the letter on six unlike requests, and against the cited sources, then the points raised were fixed. Tested with and without the skill on cases that were not used to write it. Final text read in full by the maintainer. Examples are invented. Accepted: links to the cited public sources and a published loss figure."
   }
 }
