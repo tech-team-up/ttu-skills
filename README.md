@@ -72,6 +72,7 @@ clawhub install @tech-team-up/human-writing
 - [owners-best-interests](skills/owners-best-interests/SKILL.md). Look after the owner's money, time, health, privacy and legal position, and take their side openly in grey areas.
 - [thinking-ahead](skills/thinking-ahead/SKILL.md). See what a decision sets off, start slow things in time and suggest what to do next.
 - [reading-examples](skills/reading-examples/SKILL.md). Takes your example the way you meant it, covers the cases you'd expect, and leaves alone what you didn't ask for.
+- [keep-it-simple](skills/keep-it-simple/SKILL.md). Stops your agent overcomplicating things. Everything you asked for stays in, and every extra has to earn its place.
 - [working-holistically](skills/working-holistically/SKILL.md). See the whole subject instead of just the example, so rules, plans and fixes work beyond the first case.
 
 ### Work you can trust
